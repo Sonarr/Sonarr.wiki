@@ -1,5 +1,5 @@
 ### Method 1: Upstart (Ubuntu based distros)
-Using Upstart allows for more advanced features, such as start/stop and automatic restart if it would crash.
+Using Upstart allows for more advanced features, such as start/stop and automatic restart if it crashes.
 
 **Create the NzbDrone Upstart config file**
        
