@@ -26,7 +26,7 @@ exec mono --debug $DIR/NzbDrone.exe
 
 ```
 
-Press <kbd>Ctrl</kbd>+<kbd>X</kbd> then <kbd>y</kbd> to save.
+Press <kbd>Ctrl</kbd>+<kbd>X</kbd> then <kbd>y</kbd> to save (assuming you're using nano).
 
 **Start Sonarr**
 
