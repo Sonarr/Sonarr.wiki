@@ -16,7 +16,7 @@ Please note these were the steps taken by an experienced user.
     yum install epel-release yum-utils -y
     rpm --import "http://keyserver.ubuntu.com/pks/lookup?op=get&search=0x3FA7E0328081BFF6A14DA29AA6A19B38D3D831EF"
     yum-config-manager --add-repo http://download.mono-project.com/repo/centos/
-    yum install mediainfo libzen libmediainfo curl gettext mono-core mono-devel sqlite.x86_64 -y
+    yum install wget mediainfo libzen libmediainfo curl gettext mono-core mono-devel sqlite.x86_64 -y
 
 *Add a user for sonarr to use
 
