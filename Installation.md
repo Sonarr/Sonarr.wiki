@@ -19,7 +19,6 @@
 ### Using [Homebrew Cask](https://github.com/caskroom/homebrew-cask) ###
 
 ```
-$ brew install brew-cask
 $ brew cask install sonarr
 ```
 
