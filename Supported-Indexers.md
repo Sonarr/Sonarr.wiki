@@ -68,7 +68,7 @@ Private tracker, no search api.
 
 ###KickassTorrents###
 
-Website: https://kickass.to/
+Website: none
 
 **NOTE:** By default only verified releases will be shown, this can be changed in the KAT settings within Sonarr. If you're not seeing results for in some searches, it is likely because they are not verified results.
 
