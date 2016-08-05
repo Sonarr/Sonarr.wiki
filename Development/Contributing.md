@@ -29,9 +29,13 @@ Setup guides, FAQ, the more information we have on the wiki the better.
 - Feel free to make a pull request before work is complete, this will let us see where its at and make comments/suggest improvements
 - Reach out to us on the forums or on IRC if you have any questions
 - Add tests (unit/integration)
-- Commit with *nix line endings for consistency (We checkout Windows and commit *nix)
+- Commit with *nix line endings (`LF`) for consistency (We checkout Windows and commit *nix)
 - Try to stick to one feature per request to keep things clean and easy to understand
-- Use 4 spaces instead of tabs, this is the default for VS 2012 and WebStorm (to my knowledge)
+- Spaces and tabs:
+    - Use 4 spaces for `*.less` files
+    - Use 2 spaces for `*.cs`, `*.html`, `*.js`, `*.hbs` files
+    - Don't mix indentations: if you have found file with wrong indentation - fix it all, don't fix partially.
+    Don't use tabs. Seems, like this is the default for VS 2012 and WebStorm (to my knowledge), but it is better to check style settings.
 
 ### Pull Requesting ###
 - You're probably going to get some comments or questions from us, they will be to ensure consistency and maintainability
