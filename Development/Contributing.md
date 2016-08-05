@@ -34,7 +34,9 @@ Setup guides, FAQ, the more information we have on the wiki the better.
 - Spaces and tabs:
     - Use 4 spaces for `*.less` files
     - Use 2 spaces for `*.cs`, `*.html`, `*.js`, `*.hbs` files
-    - Don't mix indentations: if you have found file with wrong indentation - fix it all, don't fix partially.
+    
+    Don't mix indentations: if you have found file with wrong indentation - fix it all, don't fix partially.
+    
     Don't use tabs. Seems, like this is the default for VS 2012 and WebStorm (to my knowledge), but it is better to check style settings.
 
 ### Pull Requesting ###
