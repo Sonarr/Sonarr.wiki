@@ -165,6 +165,6 @@ Specifying one or both of these attributes is recommended, because it allows fut
 
 ##Some References##
 Newznab specification:  http://newznab.readthedocs.org/en/latest/misc/api/  
-nZEDb specification: https://github.com/nZEDb/nZEDb/blob/master/docs/newznab_api_specification.txt  
+nZEDb specification: https://github.com/nZEDb/nZEDb/blob/0.x/docs/newznab_api_specification.txt  
 Torznab xml attributes: https://github.com/Sonarr/Sonarr/blob/develop/schemas/torznab.xsd   
 Specific (older) example: https://github.com/Sonarr/Sonarr/blob/develop/src/NzbDrone.Core.Test/Files/RSS/torznab_hdaccess_net.xml   
