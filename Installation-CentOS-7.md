@@ -80,3 +80,21 @@ Please note these were the steps taken by an experienced user.
 
     systemctl enable sonarr.service
     systemctl start sonarr.service
+
+Troubleshooting.
+
+Symptom: 
+The service has loaded and when browsing to the site it is blank.
+
+Run the following to test for missing mono links.
+`sudo systemctl stop sonarr
+ sudo systemctl start sonarr
+ journalctl -xe | grep libMonoPosixHelper.so`
+
+If you see a line similar to 
+_System.Net.WebException: /usr/lib/libMonoPosixHelper.so ---> System.DllNotFoundException: /usr/lib/libMonoPosixHelper_
+The resolution below will fix that.
+
+Resolution:
+Run the following command
+'sudo ln -s /usr/lib64/libMonoPosixHelper.so /usr/lib/libMonoPosixHelper.so'
