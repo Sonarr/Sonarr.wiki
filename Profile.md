@@ -1,3 +1,5 @@
+**Endpoint: "/profile"**
+
 ## GET ##
 
 ##### Summary #####
@@ -5,11 +7,9 @@ Gets all quality profiles
 
 ##### Parameters ######
 
-Required:
 *None*
 
-
-##### Returns Array ######
+##### Returns JsonArray ######
 
 ```JSON
 [
