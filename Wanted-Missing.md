@@ -1,10 +1,9 @@
+**Endpoint: "/wanted/missing/"**
+
 ## GET ##
 
-##### Endpoint #####
-"/wanted/missing/"
-
 ##### Summary #####
-Gets missing episode (episodes without files).
+Gets missing episode (episodes without files)
 
 ##### Parameters ######
 
@@ -18,7 +17,7 @@ Required:
 
 `sortDir (direction)` - `asc` or `desc`
 
-##### Returns ######
+##### Returns JsonObject######
 
 ````JSON
 {
