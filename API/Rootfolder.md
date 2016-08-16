@@ -1,3 +1,5 @@
+**Endpoint: "/rootfolder"**
+
 ## GET ##
 
 ##### Summary #####
@@ -5,10 +7,9 @@ Gets root folder
 
 ##### Parameters ######
 
-Required:
 *None*
 
-##### Returns Array ######
+##### Returns JsonArray ######
 
 ```JSON
 [
