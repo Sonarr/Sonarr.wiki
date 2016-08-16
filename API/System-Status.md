@@ -1,6 +1,13 @@
 **Endpoint: "/system/status"**
 
-### GET ###
+## GET ##
+
+##### Summary #####
+Returns system status
+
+##### Parameters ######
+
+*None*
 
 ##### Response #####
 ```JSON
