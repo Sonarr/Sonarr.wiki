@@ -1,3 +1,5 @@
+**Endpoint: "/calendar"**
+
 ## GET ##
 
 ##### Summary #####
