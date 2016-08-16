@@ -1,15 +1,17 @@
+**Endpoint: "/diskspace"**
+
 ## GET ##
 
 ##### Summary #####
-Gets Diskspace
+Gets information about Diskspace
 
 ##### Parameters ######
 
-Required:
 *None*
 
-```JSON
+##### Returns JsonArray ######
 
+```JSON
 [
   {
     "path": "C:\\",
