@@ -1,8 +1,17 @@
-Displays currently downloading info
+**Endpoint: "/queue"**
 
-Example:
+## GET ##
 
-````JSON
+##### Summary #####
+Gets currently downloading info
+
+##### Parameters ######
+
+*None*
+
+##### Returns JsonArray ######
+
+```JSON
 [
   {
     "series": {
@@ -126,4 +135,4 @@ Example:
     "id": 1503378561
   }
 ]
-````
+```
