@@ -22,6 +22,7 @@
 - [[Monitoring Series and Episodes]]
 
 ### Troubleshooting ###
+- [[AppData Directory]]
 - [[Newznab]]
 - [[Recovering from a Failed Update]]
 - [[Log Files]]
