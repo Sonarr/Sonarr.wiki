@@ -1,5 +1,5 @@
 ### Location ###
-The location of the log files depends on the OS, but is in Sonarr's [AppData directory] (https://github.com/Sonarr/Sonarr/wiki/AppData-Directory) (inside the logs folder) 
+The location of the log files depends where Sonarr's [AppData directory] (https://github.com/Sonarr/Sonarr/wiki/AppData-Directory) is located, the log files will be inside the logs folder.
 
 ### Trace/Debug Logs ###
 You can enable Trace or Debug logging in Settings on the General tab. Sonarr does not need to restarted for the change to take effect. This change only effects the log files, not the logging database.
