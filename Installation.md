@@ -28,6 +28,8 @@ $ brew cask install sonarr
 
 # Linux #
 
+_Mono 3.10 or later is required._
+
 ### Debian/Ubuntu ###
 
 **mono**
