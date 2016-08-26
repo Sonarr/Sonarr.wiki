@@ -14,6 +14,12 @@ Optional:
 `start (date)`
 `end (date)`
 
+##### Example #####
+
+To get a list of all items appearing on the Sonarr calendar between January 26, 2014 and January 27, 2014, you could call:
+
+http://<your.sonar.ip.address>:<port>/api/calendar?apikey=<YourApiKey>&start=2014-01-26&end=2014-01-27
+
 ##### Returns JsonArray ######
 
 ````JSON
