@@ -87,9 +87,10 @@ Please note these were the steps taken by an experienced user.
 The service has loaded and when browsing to the site it is blank.
 
 Run the following to test for missing mono links.
-`sudo systemctl stop sonarr
- sudo systemctl start sonarr
- journalctl -xe | grep libMonoPosixHelper.so`
+
+    systemctl stop sonarr
+    systemctl start sonarr
+    journalctl -xe | grep libMonoPosixHelper.so
 
 If you see a line similar to  
 
@@ -100,4 +101,4 @@ The resolution below will fix that.
 ### Resolution:
 Run the following command  
 
-`sudo ln -s /usr/lib64/libMonoPosixHelper.so /usr/lib/libMonoPosixHelper.so`
+`ln -s /usr/lib64/libMonoPosixHelper.so /usr/lib/libMonoPosixHelper.so`
