@@ -136,7 +136,7 @@ _Tested on a ReadyNAS 314 with ReadyNAS OS v6.4.1_
 * Follow the instructions above for Debian/Ubuntu, starting from the section "Add Sonarr's repository to your software source". 
 * Mono will be installed automatically as a dependency.
 
-Startup script can be found here http://nzbdrone.readthedocs.org/Autostart-on-Debian/
+Startup script can be found here https://github.com/Sonarr/Sonarr/wiki/Autostart-on-Debian
 
 ### QNAP ###
 
