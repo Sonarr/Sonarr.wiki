@@ -29,3 +29,10 @@ The built-in method will backup Sonarr files and settings, stop Sonarr, update t
 
 #### Script ####
 The script should handle the the same as the built-in updater, if you need to handle stopping and starting services (upstart/launchd/etc) you will need to do that here.
+
+The script takes the following parameters: 
+* {processId}: processid of currently running Sonarr instance
+* {updateSourceFolder}: folder containing new installation, ready to be moved to wherever you want it
+* {executingApp/monoPath}: path to mono/binary
+* {preservedArgumentsToRestartSonarr}: arguments to pass to the binary at restart
+
