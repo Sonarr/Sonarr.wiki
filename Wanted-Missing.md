@@ -9,13 +9,15 @@ Gets missing episode (episodes without files)
 
 Required:
 
-`page (int)` - 1-indexed
-
-`pageSize (int)`
-
 `sortKey (string)` - `series.title` or `airDateUtc`
 
-`sortDir (direction)` - `asc` or `desc`
+Optional:
+
+`page (int)` - 1-indexed Default: 1
+
+`pageSize (int)` Default: 10
+
+`sortDir (direction)` - `asc` or `desc` Default: asc
 
 ##### Returns JsonObject######
 
