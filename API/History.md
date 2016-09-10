@@ -24,145 +24,166 @@ Optional:
 ````JSON
 {
   "page": 1,
-  "pageSize": 15,
+  "pageSize": 10,
   "sortKey": "date",
   "sortDirection": "descending",
-  "totalRecords": 100, //Use to disable paging when additional results are not available
+  "totalRecords": 8094,
   "records": [
     {
-      "episodeId": 100,
-      "seriesId": 1,
-      "sourceTitle": "archer.2009.s05e02.hdtv.x264-killers",
+      "episodeId": 5276,
+      "seriesId": 60,
+      "sourceTitle": "Blindspot S01E11 1080p WEB-DL DD5 1 H 264-NTB",
       "quality": {
         "quality": {
-          "id": 1,
-          "name": "SDTV",
-          "weight": 1
+          "id": 3,
+          "name": "WEBDL-1080p"
         },
-        "proper": false
+        "revision": {
+          "version": 1,
+          "real": 0
+        }
       },
-      "date": "2014-01-21T03:54:47.5479441Z",
+      "qualityCutoffNotMet": false,
+      "date": "2016-09-10T20:26:32.2634211Z",
+      "downloadId": "SABnzbd_nzo_tlsnni",
       "eventType": "downloadFolderImported",
       "data": {
-        "droppedPath": "D:\\Completed\\Unsorted TV\\Archer.2009.S05E02.HDTV.x264-KILLERS\\archer.2009.s05e02.hdtv.x264-killers.mp4",
-        "importedPath": "T:\\Archer (2009)\\Season 05\\Archer (2009) - S05E02 - Archer Vice- A Kiss While Dying [SDTV].mp4"
+        "droppedPath": "d:\\tvshows\\Blindspot S01E11 1080p WEB-DL DD5 1 H 264-NTB\\160223_06.mkv",
+        "importedPath": "F:\\TV_Shows\\Blindspot\\Season 01\\Blindspot.S01E11.Cease.Forcing.Enemy.WEBDL-1080p.mkv",
+        "downloadClient": "Sabnzbd"
       },
       "episode": {
-        "seriesId": 7,
-        "episodeFileId": 14359,
-        "seasonNumber": 5,
-        "episodeNumber": 2,
-        "title": "Archer Vice: A Kiss While Dying",
-        "airDate": "2014-01-20",
-        "airDateUtc": "2014-01-21T03:00:00Z",
-        "overview": "Archer, Pam and Lana travel to Miami to visit some old friends. It's a fondue party!",
+        "seriesId": 60,
+        "episodeFileId": 3464,
+        "seasonNumber": 1,
+        "episodeNumber": 11,
+        "title": "Cease Forcing Enemy",
+        "airDate": "2016-02-29",
+        "airDateUtc": "2016-03-01T01:00:00Z",
+        "overview": "Jane reels from a series of massive revelations about her tattoos and grapples with whether to trust Oscar. Meanwhile, a tattoo leads the team to a shocking discovery in the Black Sea.",
         "hasFile": true,
         "monitored": true,
-        "sceneEpisodeNumber": 0,
-        "sceneSeasonNumber": 0,
-        "tvDbEpisodeId": 0,
-        "downloading": false,
-        "id": 20985
+        "absoluteEpisodeNumber": 11,
+        "unverifiedSceneNumbering": false,
+        "id": 5276
       },
       "series": {
-        "title": "Archer (2009)",
+        "title": "Blindspot",
+        "sortTitle": "blindspot",
         "seasonCount": 0,
-        "episodeCount": 0,
-        "episodeFileCount": 0,
         "status": "continuing",
-        "overview": "At ISIS, an international spy agency, global crises are merely opportunities for its highly trained employees to confuse, undermine, betray and royally screw each other. At the center of it all is suave master spy Sterling Archer, whose less-than-masculine code name is \"Duchess.\" Archer works with his domineering mother Malory, who is also his boss. Drama revolves around Archer's ex-girlfriend, Agent Lana Kane and her new boyfriend, ISIS comptroller Cyril Figgis, as well as Malory's lovesick secretary, Cheryl.",
-        "network": "FX",
-        "airTime": "7:00pm",
+        "overview": "A vast international plot explodes when a beautiful Jane Doe is discovered naked in Times Square, completely covered in mysterious, intricate tattoos with no memory of who she is or how she got there. But there's one tattoo that is impossible to miss: the name of FBI agent Kurt Weller, emblazoned across her back. \"Jane,\" Agent Weller and the rest of the FBI quickly realize that each mark on her body is a crime to solve, leading them closer to the truth about her identity and the mysteries to be revealed.",
+        "network": "NBC",
+        "airTime": "20:00",
         "images": [],
         "seasons": [],
-        "year": 0,
-        "path": "T:\\Archer (2009)",
-        "qualityProfileId": 1,
+        "year": 2015,
+        "path": "F:\\TV_Shows\\Blindspot",
+        "profileId": 6,
         "seasonFolder": true,
         "monitored": true,
         "useSceneNumbering": false,
-        "runtime": 30,
-        "tvdbId": 110381,
-        "tvRageId": 23354,
-        "firstAired": "2009-09-18T02:00:00Z",
-        "lastInfoSync": "2014-01-26T19:24:53.0106115Z",
+        "runtime": 45,
+        "tvdbId": 295647,
+        "tvRageId": 0,
+        "tvMazeId": 1855,
+        "firstAired": "2015-09-21T04:00:00Z",
+        "lastInfoSync": "2016-09-10T09:03:51.98498Z",
         "seriesType": "standard",
-        "cleanTitle": "archer2009",
-        "imdbId": "tt1486217",
-        "titleSlug": "archer-2009",
-        "id": 7
+        "cleanTitle": "blindspot",
+        "imdbId": "tt4474344",
+        "titleSlug": "blindspot",
+        "certification": "TV-14",
+        "genres": [],
+        "tags": [
+          2
+        ],
+        "added": "2015-08-13T01:36:54.4303036Z",
+        "ratings": {
+          "votes": 51,
+          "value": 8.1
+        },
+        "qualityProfileId": 6,
+        "id": 60
       },
-      "id": 3331
+      "id": 11915
     },
     {
-      "episodeId": 100,
-      "seriesId": 1,
-      "sourceTitle": "Archer.2009.S05E02.HDTV.x264-KILLERS",
+      "episodeId": 5276,
+      "seriesId": 60,
+      "sourceTitle": "F:\\TV_Shows\\Blindspot\\Season 01\\Blindspot.S01E11.Cease.Forcing.Enemy.HDTV-1080p.Proper.mkv",
       "quality": {
         "quality": {
-          "id": 1,
-          "name": "SDTV",
-          "weight": 1
+          "id": 9,
+          "name": "HDTV-1080p"
         },
-        "proper": false
+        "revision": {
+          "version": 2,
+          "real": 0
+        }
       },
-      "date": "2014-01-21T03:53:44.7999213Z",
-      "eventType": "grabbed",
+      "qualityCutoffNotMet": true,
+      "date": "2016-09-10T20:26:27.9055911Z",
+      "eventType": "episodeFileDeleted",
       "data": {
-        "indexer": "Nzbs.org",
-        "nzbInfoUrl": "http://nzbs.org/details/eab47be5f459b9136a45cf779683d13c",
-        "releaseGroup": "KILLERS",
-        "age": "0",
-        "downloadClient": "SabnzbdClient",
-        "downloadClientId": "SABnzbd_nzo_bdmnfn"
+        "reason": "Upgrade"
       },
       "episode": {
-        "seriesId": 7,
-        "episodeFileId": 14359,
-        "seasonNumber": 5,
-        "episodeNumber": 2,
-        "title": "Archer Vice: A Kiss While Dying",
-        "airDate": "2014-01-20",
-        "airDateUtc": "2014-01-21T03:00:00Z",
-        "overview": "Archer, Pam and Lana travel to Miami to visit some old friends. It's a fondue party!",
+        "seriesId": 60,
+        "episodeFileId": 3464,
+        "seasonNumber": 1,
+        "episodeNumber": 11,
+        "title": "Cease Forcing Enemy",
+        "airDate": "2016-02-29",
+        "airDateUtc": "2016-03-01T01:00:00Z",
+        "overview": "Jane reels from a series of massive revelations about her tattoos and grapples with whether to trust Oscar. Meanwhile, a tattoo leads the team to a shocking discovery in the Black Sea.",
         "hasFile": true,
         "monitored": true,
-        "sceneEpisodeNumber": 0,
-        "sceneSeasonNumber": 0,
-        "tvDbEpisodeId": 0,
-        "downloading": false,
-        "id": 20985
+        "absoluteEpisodeNumber": 11,
+        "unverifiedSceneNumbering": false,
+        "id": 5276
       },
       "series": {
-        "title": "Archer (2009)",
+        "title": "Blindspot",
+        "sortTitle": "blindspot",
         "seasonCount": 0,
-        "episodeCount": 0,
-        "episodeFileCount": 0,
         "status": "continuing",
-        "overview": "At ISIS, an international spy agency, global crises are merely opportunities for its highly trained employees to confuse, undermine, betray and royally screw each other. At the center of it all is suave master spy Sterling Archer, whose less-than-masculine code name is \"Duchess.\" Archer works with his domineering mother Malory, who is also his boss. Drama revolves around Archer's ex-girlfriend, Agent Lana Kane and her new boyfriend, ISIS comptroller Cyril Figgis, as well as Malory's lovesick secretary, Cheryl.",
-        "network": "FX",
-        "airTime": "7:00pm",
+        "overview": "A vast international plot explodes when a beautiful Jane Doe is discovered naked in Times Square, completely covered in mysterious, intricate tattoos with no memory of who she is or how she got there. But there's one tattoo that is impossible to miss: the name of FBI agent Kurt Weller, emblazoned across her back. \"Jane,\" Agent Weller and the rest of the FBI quickly realize that each mark on her body is a crime to solve, leading them closer to the truth about her identity and the mysteries to be revealed.",
+        "network": "NBC",
+        "airTime": "20:00",
         "images": [],
         "seasons": [],
-        "year": 0,
-        "path": "T:\\Archer (2009)",
-        "qualityProfileId": 1,
+        "year": 2015,
+        "path": "F:\\TV_Shows\\Blindspot",
+        "profileId": 6,
         "seasonFolder": true,
         "monitored": true,
         "useSceneNumbering": false,
-        "runtime": 30,
-        "tvdbId": 110381,
-        "tvRageId": 23354,
-        "firstAired": "2009-09-18T02:00:00Z",
-        "lastInfoSync": "2014-01-26T19:24:53.0106115Z",
+        "runtime": 45,
+        "tvdbId": 295647,
+        "tvRageId": 0,
+        "tvMazeId": 1855,
+        "firstAired": "2015-09-21T04:00:00Z",
+        "lastInfoSync": "2016-09-10T09:03:51.98498Z",
         "seriesType": "standard",
-        "cleanTitle": "archer2009",
-        "imdbId": "tt1486217",
-        "titleSlug": "archer-2009",
-        "id": 7
+        "cleanTitle": "blindspot",
+        "imdbId": "tt4474344",
+        "titleSlug": "blindspot",
+        "certification": "TV-14",
+        "genres": [],
+        "tags": [
+          2
+        ],
+        "added": "2015-08-13T01:36:54.4303036Z",
+        "ratings": {
+          "votes": 51,
+          "value": 8.1
+        },
+        "qualityProfileId": 6,
+        "id": 60
       },
-      "id": 3330
-    },
+      "id": 11914
+    }
   ]
 }
 ````
