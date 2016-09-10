@@ -17,7 +17,7 @@ Optional:
 
 `pageSize (int)` - Default: 15
 
-`sortDir (direction)` - `asc` or `desc` - Default: asc
+`sortDir (string)` - `asc` or `desc` - Default: asc
 
 ##### Returns JsonArray ######
 
