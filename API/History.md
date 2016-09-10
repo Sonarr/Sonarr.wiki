@@ -1,17 +1,25 @@
+**Endpoint: "/history"**
+
 ## GET ##
 
 ##### Summary #####
-Gets history (grabs/failures/completed).
+Gets history (grabs/failures/completed)
 
 ##### Parameters ######
 
 Required:
-`page (int)` - 1-indexed
-`pageSize (int)`
-`sortKey (string)` - `series.title` or `date`
-`sortDir (direction)` - `asc` or `desc`
 
-##### Returns ######
+`sortKey (string)` - `series.title` or `date`
+
+Optional:
+
+`page (int)` - 1-indexed Default: 1
+
+`pageSize (int)` - Default: 15
+
+`sortDir (direction)` - `asc` or `desc` - Default: asc
+
+##### Returns JsonArray ######
 
 ````JSON
 {
