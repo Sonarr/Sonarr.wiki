@@ -90,7 +90,7 @@ This means your sqlite database that stores most of the information for Sonarr i
 
 ### Why does Sonarr refresh series information so frequently? ###
 
-Sonarr refreshes series and episode information in addition to rescanning the disk for files every 12 hours. This might seem aggressive, but is a very important process. The data refresh from trakt is important, because new episode information is synced down, air dates, number of episodes, status (continuing/ended). Even shows that aren't airing are being updated with new information.
+Sonarr refreshes series and episode information in addition to rescanning the disk for files every 12 hours. This might seem aggressive, but is a very important process. The data refresh from our TVDB proxy is important, because new episode information is synced down, air dates, number of episodes, status (continuing/ended). Even shows that aren't airing are being updated with new information.
 
 The disk scan is less important, but is used to check for new files that weren't sorted by Sonarr and detect deleted files.
 
