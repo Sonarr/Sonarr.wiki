@@ -4,7 +4,7 @@ _By default log files are Info level logs, if debug or trace logs are required y
 The location of the log files depends where Sonarr's [AppData directory] (https://github.com/Sonarr/Sonarr/wiki/AppData-Directory) is located, the log files will be inside the logs folder.
 
 ### Trace/Debug Logs ###
-You can enable Trace or Debug logging in Settings on the General tab. Sonarr does not need to restarted for the change to take effect. This change only effects the log files, not the logging database.
+You can enable Trace or Debug logging in Settings on the General tab, by setting the `Log Level`. Sonarr does not need to restarted for the change to take effect. This change only effects the log files, not the logging database.
 
 ### Clearing Logs ###
 You can clear log files and the logs database directly from the UI, under System -> Logs -> Files and System -> Logs respectively.
