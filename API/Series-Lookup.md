@@ -10,7 +10,7 @@ Searches for new shows on trakt
 Required:
 `term` - query string for the search (Use `tvdb:12345` to lookup TVDB ID 12345)
 
-eg: localhost/api/Series/lookup?term=The%20Blacklist
+eg: localhost/api/series/lookup?term=The%20Blacklist
 
 ##### Returns Array ######
 
