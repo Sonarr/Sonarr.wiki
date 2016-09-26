@@ -23,8 +23,8 @@ Website: http://www.prowlapp.com/
 
 ##Media Centers##
  
-###XBMC###
-Website: http://xbmc.org/
+###Kodi (XBMC)###
+Website: https://kodi.tv/
 
 ###PlexServer###
 Website: https://plex.tv/
