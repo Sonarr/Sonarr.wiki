@@ -19,7 +19,7 @@ Website: http://growl.info/
 Website: http://www.prowlapp.com/
 
 ###Email###
-
+If you're using Gmail and have 2-factor authentication enabled you need to use an App Specific password: https://support.google.com/accounts/answer/185833
 
 ##Media Centers##
  
