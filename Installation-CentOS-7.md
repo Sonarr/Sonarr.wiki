@@ -69,7 +69,6 @@ yum -y install wget git par2cmdline p7zip unrar unzip tar gcc python-yenc python
     cat > sonarr.xml << EOF
 
 
-    <?xml version="1.0" encoding="utf-8"?>
     <service>
       <short>sonarr</short>
       <description>Sonarr Download Service</description>
