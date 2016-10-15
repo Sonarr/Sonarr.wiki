@@ -129,8 +129,8 @@ FreeNAS 9.3 now has a one-click Sonarr [plugin] (http://doc.freenas.org/9.3/free
 
 ### NETGEAR ReadyNAS ###
 
-_Tested on a ReadyNAS 516 with ReadyNAS OS v6.5.1_
-_Tested on a ReadyNAS 516 with ReadyNAS OS v6.2.2_
+_Tested on a ReadyNAS 516 with ReadyNAS OS v6.5.1_  
+_Tested on a ReadyNAS 516 with ReadyNAS OS v6.2.2_  
 _Tested on a ReadyNAS 314 with ReadyNAS OS v6.4.1_
 
 * SSH into your NAS as root.  
