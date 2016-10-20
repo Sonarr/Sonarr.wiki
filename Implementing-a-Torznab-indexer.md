@@ -128,6 +128,8 @@ All these attributes are optional, the bold ones are recommended. Please note th
 |:---------------------|:--------|:-----------------------------------------------|
 | type                 | string  | series,movie,music,book (if unknown just omit) |
 | **size**             | integer | size of the release in bytes                   |
+| **files**            | integer | Number of files                                |
+| **grabs**            | integer | Number of times item downloaded                |
 | **tvdbid**           | integer | id for thetvdb.com                             |
 | rageid               | integer | id for tvrage.com                              |
 | **tvmazeid**         | integer | id for tvmaze.com                              |
