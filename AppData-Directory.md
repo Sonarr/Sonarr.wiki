@@ -14,3 +14,4 @@ Sonarr's AppData folder contains the the databases for logs and general app info
 
 ##### QNAP #####
 `/share/MD0_DATA/homes/admin/.config/NzbDrone`
+`/share/CACHEDEV1_DATA/SONARR_CONFIG`
