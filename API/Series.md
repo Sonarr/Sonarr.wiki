@@ -198,7 +198,6 @@ Required:
 `path (string)` - full path to the series on disk
 *or*
 `rootFolderPath (string)` - full path will be created by combining the rootFolderPath with the series title
-`images (array`
 
 Optional:
 `tvRageId (int)`
