@@ -9,7 +9,8 @@ Setup guides, FAQ, the more information we have on the wiki the better.
 
 ### Tools required ###
 - Visual Studio 2013 ([Express Edition](http://www.microsoft.com/visualstudio/eng/products/visual-studio-express-for-web "Express Edition") might work but not tested.)
-  Visual Studio 2013 might not come with the nuget packages - whereas Visual Studio 2015 definitely does.
+  
+ Visual Studio 2013 might not come with the nuget packages - whereas Visual Studio 2015 definitely does.
 
 - [Git](http://git-scm.com/downloads)
 - [NodeJS](http://nodejs.org/download/)
