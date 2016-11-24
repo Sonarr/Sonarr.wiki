@@ -129,5 +129,5 @@ If all is well, you should see the following outputs.
 Test from a different user account to confirm these user and group permissions
 
       su - test123
-      test123@mac-sparky:~$ cd /opt/NzbDrone/
-      -su: cd: /opt/NzbDrone/: Permission denied
+      cd /opt/NzbDrone/
+      -su cd: /opt/NzbDrone/: Permission denied
