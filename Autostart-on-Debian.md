@@ -104,3 +104,8 @@ For security purposes, you can prevent this account from being logged into by ed
 
       /etc/passwd 'nzbdrone:x:1001:1001:NzbDrone Sonarr Media:/opt/NzbDrone:/bin/false'
       /etc/shadow 'nzbdrone:*:17124:0:99999:7:::'
+
+Utilizing the '/usr/sbin/nologin' option will output what's seen below, when attempting to change to that user from root.
+
+      su - nzbdrone
+      This account is currently not available.
