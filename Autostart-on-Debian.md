@@ -109,3 +109,25 @@ Utilizing the '/usr/sbin/nologin' option will output what's seen below, when att
 
       su - nzbdrone
       This account is currently not available.
+
+Now, recursively edit the /opt/NzbDrone directory to only allow read, write and executable access to the directory owner and other users in the same group as this directory.
+
+      chmod 770 /opt/NzbDrone -R
+
+Add the directory to the group 'nzbdrone' and modify the owner to 'nzbdrone'
+     
+      chown nzbdrone:nzbdrone /opt/NzbDrone -R
+
+If all is well, you should see the following outputs.
+ 
+      ls -ld /opt/NzbDrone/
+      drwxrwx--- 4 nzbdrone nzbdrone 4096 Nov 23 17:31 /opt/NzbDrone/  
+
+      ls -la /opt/NzbDrone/NzbDrone.exe
+      -rwxrwx--- 1 nzbdrone nzbdrone 23552 Nov  6 13:05 /opt/NzbDrone/NzbDrone.exe
+
+Test from a different user account to confirm these user and group permissions
+
+      su - test123
+      test123@mac-sparky:~$ cd /opt/NzbDrone/
+      -su: cd: /opt/NzbDrone/: Permission denied
