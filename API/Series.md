@@ -193,7 +193,7 @@ Required:
 `title (string)`
 `qualityProfileId (int)`
 `titleSlug (string)`
-`image (array) - Dunno why but had to add it to get this working
+`images (array) - Dunno why but had to add it to get this working
 `seasons (array)` - See GET output for format
 
 `path (string)` - full path to the series on disk
