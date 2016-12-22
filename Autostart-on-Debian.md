@@ -9,7 +9,7 @@ The instructions for Ubuntu/Debian did not seem to work for Debian very well, an
 **Paste the following, changing applicable variables**       
 ````bash
         
-#! /bin/sh
+#!/bin/sh -
 ### BEGIN INIT INFO
 # Provides:          NzbDrone
 # Required-Start:    $local_fs $network $remote_fs
