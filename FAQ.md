@@ -114,6 +114,10 @@ When a torrent is still seeding Sonarr will either Copy or Hardlink the files to
 
 In the event that TheTVDB is unavailable Sonarr is unable to get search results and you will be unable to add any new series by searching. You may be able to add a new series by TheTVDB ID if you know what it is, the UI explains how to add it by an ID.
 
+#### Why can't I add a new series when I know the TVDB ID? ####
+
+Sonarr cannot add any series that does not have an English language title. If you try to add a series via TVDB ID that does not have an English title, it will fail without explaining why.
+
 ### I use Sonarr on a Mac and it suddenly stopped working. What happened? ###
 
 Most likely this is due to a MacOS bug which caused one of the Sonarr databases to be corrupted. Follow these steps to resolve:
