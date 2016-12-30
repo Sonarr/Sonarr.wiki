@@ -8,7 +8,7 @@ Several presets are available, but most require an API key to be accessible.
 
 ###Omgwtfnzbs###
 
-Website: https://omgwtfnzbs.org/  
+Website: https://omgwtfnzbs.me/
 
 ###Wombles###
 
