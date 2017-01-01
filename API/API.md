@@ -32,6 +32,7 @@ All requests made to the api endpoint require API Key authentication using the X
 - [[Episode]]
 - [[EpisodeFile]]
 - [[History]]
+- [[Images]]
 - [[Wanted Missing]]
 - [[Queue]]
 - [[Profile]]
