@@ -116,7 +116,7 @@ In the event that TheTVDB is unavailable Sonarr is unable to get search results 
 
 #### Why can't I add a new series when I know the TVDB ID? ####
 
-Sonarr cannot add any series that does not have an English language title. If you try to add a series via TVDB ID that does not have an English title, it will fail without explaining why.
+Sonarr cannot add any series that does not have an English language title. If you try to add a series via TVDB ID that does not have an English title. If no English title exist for that series on TheTVDB it will need to be added (if available).
 
 ### I use Sonarr on a Mac and it suddenly stopped working. What happened? ###
 
