@@ -108,12 +108,6 @@ http://update.sonarr.tv/v2/master/mono/NzbDrone.master.tar.gz
 
     mono --debug NzbDrone.exe
 
-# Docker #
-
-There is a Docker image available that lets you update within the container as well as install from the develop branch.  [tuxeh/sonarr](https://registry.hub.docker.com/u/tuxeh/sonarr/)
-
-For more info about Docker check out the [official website](https://www.docker.com).
-
 # NAS #
 
 Also see [[https://github.com/Sonarr/Sonarr/wiki/Autostart-on-Linux]] for autostart hints.
