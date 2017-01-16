@@ -76,5 +76,5 @@ _If you're not running Sonarr on a Synology, skip these steps_
 
 ## Generate a Self-signed Certificate ##
 
-`openssl genrsa -out yourdomain.key 2048`
-`openssl req -new -x509 -key yourdomain.key -out yourdomain.cert -days 3650 -subj /CN=yourdomain`
+    openssl genrsa -out yourdomain.key 2048
+    openssl req -new -x509 -key yourdomain.key -out yourdomain.cert -days 3650 -subj /CN=yourdomain`
