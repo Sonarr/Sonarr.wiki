@@ -1,0 +1,1 @@
+If you have forgotten your password you can reset it by [Disabling Authentication](https://github.com/Sonarr/Sonarr/wiki/Disable-Authentication) and then setting a new password. You will need access to the system as the password cannot be reset from within Sonarr.
