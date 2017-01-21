@@ -47,7 +47,7 @@ mono 3.10 is included for x86/x64 in our repo (mirrored from Xamarin's). Some pl
 	Install all the repo's from mono's official site: 
 	http://www.mono-project.com/docs/getting-started/install/linux/
 
-	sudo apt-get install mono-devel
+	sudo apt-get install libmono-cil-dev
 
 **Add Sonarr's repository to your software source**
        
