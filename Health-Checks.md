@@ -128,4 +128,7 @@ This message may appear if a previous root folder is no longer used. To remove o
 2. In the 'Path' dropdown, select 'Add a different path'
 3. Click the cross at the end of a row to remove the unused path 
 
+Note - if the folder has been removed from the operating system.  in order to get rid of the warning:
+  recreate the folder in operating system , restart sonar.  else you will not be able to select it from dropdown box.   then remove from operating system.
+
 The message will continue to appear until all series have their root folder updated to the new root folder. To change the root folder for other series, visit the series editor.
