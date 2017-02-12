@@ -59,3 +59,7 @@ Website: http://www.qbittorrent.org/
 Requires Vuze 5.0.0.0 or higher
 
 Website: https://www.vuze.com/
+
+### Download Station (Synology)
+
+### Hadouken
