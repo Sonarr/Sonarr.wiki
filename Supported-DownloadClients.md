@@ -62,6 +62,8 @@ Website: https://www.vuze.com/
 
 ### Download Station (Synology)
 
+Website:  https://www.synology.com/en-global/knowledgebase/DSM/help/DownloadStation/DownloadStation_desc
+
 ### Hadouken
 
-https://github.com/hadouken/hadouken/releases
+Website:  http://docs.hdkn.net/en/latest/index.html
