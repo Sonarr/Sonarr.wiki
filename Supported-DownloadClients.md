@@ -60,7 +60,7 @@ Requires Vuze 5.0.0.0 or higher
 
 Website: https://www.vuze.com/
 
-### Download Station (Synology)
+### DownloadStation
 
 Website:  https://www.synology.com/en-global/knowledgebase/DSM/help/DownloadStation/DownloadStation_desc
 
