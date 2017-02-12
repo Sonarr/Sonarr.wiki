@@ -63,3 +63,5 @@ Website: https://www.vuze.com/
 ### Download Station (Synology)
 
 ### Hadouken
+
+https://github.com/hadouken/hadouken/releases
