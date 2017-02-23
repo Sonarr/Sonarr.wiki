@@ -8,9 +8,15 @@ Searches for new shows on trakt
 ##### Parameters ######
 
 Required:
-`term` - query string for the search (Use `tvdb:12345` to lookup TVDB ID 12345)
+`term` = Either the Series' Name, using `%20` to signify spaces, as in `term=The%20Blacklist`
 
-eg: localhost/api/series/lookup?term=The%20Blacklist
+Or you can use `tvdb:266189` if you know the program's TV Database ID Number - as in `term=tvdb:266189`
+
+#### Full Breakdown: ####
+
+`curl --request GET "localhost:8989/api/series/lookup?term=The%20Blacklist&apikey=YOURAPIKEY"`
+  -- or --
+`curl --request GET "localhost:8989/api/series/lookup?term=tvdb:266189&apikey=YOURAPIKEY"`
 
 ##### Returns Array ######
 
@@ -18,49 +24,77 @@ eg: localhost/api/series/lookup?term=The%20Blacklist
 [
   {
     "title": "The Blacklist",
-    "seasonCount": 1,
-    "episodeCount": 0,
-    "episodeFileCount": 0,
+    "sortTitle": "blacklist",
+    "seasonCount": 4,
     "status": "continuing",
-    "overview": "Raymond \"Red\" Reddington, one of the FBI's most wanted fugitives, surrenders in person at FBI Headquarters in Washington, D.C. He claims that he and the FBI have the same interests: bringing down dangerous criminals and terrorists. Reddington will co-operate, but insists that he will speak only to Elizabeth Keen, a rookie FBI profiler. Keen questions Reddington's sudden interest in her, though he claims that Keen is very special. After the FBI brings down a terrorist he provided information on, Reddington reveals that the terrorist is only just the first of many. In the last two decades, he's made a list of criminals and terrorists he believes the FBI cannot find because they did not know they exist and that they matter the most. Reddington calls it \"The Blacklist\".",
+    "overview": "Raymond \"Red\" Reddington, one of the FBI's most wanted fugitives, surrenders in person at FBI Headquarters in Washington, D.C. He claims that he and the FBI have the same interests: bringing down dangerous criminals and terrorists. In the last two decades, he's made a list of criminals and terrorists that matter the most but the FBI cannot find because it does not know they exist. Reddington calls this \"The Blacklist\".\nReddington will co-operate, but insists that he will speak only to Elizabeth Keen, a rookie FBI profiler.",
     "network": "NBC",
+    "airTime": "21:00",
     "images": [
       {
+        "coverType": "fanart",
+        "url": "http://thetvdb.com/banners/fanart/original/266189-24.jpg"
+      },
+      {
         "coverType": "banner",
-        "url": "http://slurm.trakt.us/images/banners/23288.8.jpg"
+        "url": "http://thetvdb.com/banners/graphical/266189-g22.jpg"
       },
       {
         "coverType": "poster",
-        "url": "http://slurm.trakt.us/images/posters/23288.8-300.jpg"
-      },
-      {
-        "coverType": "fanart",
-        "url": "http://slurm.trakt.us/images/fanart/23288.8.jpg"
+        "url": "http://thetvdb.com/banners/posters/266189-14.jpg"
       }
     ],
-    "remotePoster": "http://slurm.trakt.us/images/posters/23288.8-300.jpg",
+    "remotePoster": "http://thetvdb.com/banners/posters/266189-14.jpg",
     "seasons": [
+      {
+        "seasonNumber": 0,
+        "monitored": false
+      },
       {
         "seasonNumber": 1,
         "monitored": false
       },
       {
-        "seasonNumber": 0,
+        "seasonNumber": 2,
+        "monitored": false
+      },
+      {
+        "seasonNumber": 3,
+        "monitored": false
+      },
+      {
+        "seasonNumber": 4,
         "monitored": false
       }
     ],
     "year": 2013,
-    "qualityProfileId": 0,
+    "profileId": 0,
     "seasonFolder": false,
     "monitored": false,
     "useSceneNumbering": false,
-    "runtime": 60,
+    "runtime": 45,
     "tvdbId": 266189,
     "tvRageId": 35048,
+    "tvMazeId": 69,
+    "firstAired": "2013-09-23T05:00:00Z",
     "seriesType": "standard",
-    "cleanTitle": "blacklist",
+    "cleanTitle": "theblacklist",
     "imdbId": "tt2741602",
-    "titleSlug": "the-blacklist"
+    "titleSlug": "the-blacklist",
+    "certification": "TV-14",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "tags": [],
+    "added": "0001-01-01T00:00:00Z",
+    "ratings": {
+      "votes": 182,
+      "value": 8.6
+    },
+    "qualityProfileId": 0
   }
 ]
 ```
