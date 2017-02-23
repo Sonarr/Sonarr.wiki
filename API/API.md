@@ -1,14 +1,19 @@
 ## URL ##
 
-All API endpoints are based off of `/api`. As in, if you access Sonarr via `http://localhost:8989`, the API root would be `http://localhost:8989/api`. You can also take the example `http://192.168.1.20:8989/sonarr/api`. All other items build after this.
+All API endpoints are based off of `/api`. As in, if you access Sonarr via `http://localhost:8989`, the API root would be `http://localhost:8989/api`. You can also take the example `http://192.168.1.20:8989/sonarr/api`. 
+
+All other items build after this.
 
 ## Authentication ##
 
 All requests made to the API endpoint require the API Key authentication using the `X-Api-Key` header or using the ```?apikey=``` query string:
 
-```http://localhost:8989/api/system/status?apikey=${YOUR_API_KEY}```
+```
+http://localhost:8989/api/system/status?apikey=${YOUR_API_KEY}
+```
 
 Where:
+
 1. `http://localhost:8989/api` is the main API Endpoint
 2. `/system/status` would be the specific GET request, which can be submitted by the other commands.
 3. `?apikey=${YOUR_API_KEY}` is required for requests against your Sonarr instance, and gets stuck here at the end.
@@ -28,8 +33,8 @@ Where:
 
 ## Content Type ##
 
-- All POST/PUT requests require all parameters to be JSON encoded in the body, unless otherwise noted.
-- All GET requests will return a JSON encoded response
+- All `POST/PUT` requests require all parameters to be JSON encoded in the body, unless otherwise noted.
+- All `GET` requests will return a JSON encoded response
 
 ## Endpoints ##
 
