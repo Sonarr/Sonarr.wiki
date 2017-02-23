@@ -14,9 +14,15 @@ Or you can use `tvdb:266189` if you know the program's TV Database ID Number - a
 
 #### Full Breakdown: ####
 
-`curl --request GET "localhost:8989/api/series/lookup?term=The%20Blacklist&apikey=YOURAPIKEY"`
-  -- or --
-`curl --request GET "localhost:8989/api/series/lookup?term=tvdb:266189&apikey=YOURAPIKEY"`
+```
+curl --request GET "localhost:8989/api/series/lookup?term=The%20Blacklist&apikey=YOURAPIKEY"
+```
+  
+-- or --
+
+```
+curl --request GET "localhost:8989/api/series/lookup?term=tvdb:266189&apikey=YOURAPIKEY"
+```
 
 ##### Returns Array ######
 
