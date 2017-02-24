@@ -8,16 +8,19 @@ Queries the status of a previously started command, or all currently started com
 
 ##### Parameters ######
 
-Optional route {id}:
+Required: 
+*None* 
 
+Optional: 
 `id (int)` Unique ID of the command
 
 ##### Returns ######
 
-For `api/command`   
-Array of json objects   
+For `api/command`
+An array of JSON objects
 
 For `api/command/{id}`
+
 ````JSON
 {
   "name": "RescanSeries",
@@ -32,12 +35,15 @@ For `api/command/{id}`
 ## POST ##
 
 ##### Summary #####
-Publish a new command for Sonarr to run. These commands are executed asynchronously; use GET to retrieve the current status.
+Publish a new command for Sonarr to run. 
+
+These commands are executed asynchronously; use `GET` to retrieve the current status. 
+ 
+And, remember, all `POST/PUT` requests require all parameters to be JSON encoded in the body, unless otherwise noted. 
 
 ##### Parameters ######
 
 Required:
-
 `name (string)`
 
 ##### Returns ######
@@ -61,7 +67,6 @@ Refresh series information from trakt and rescan disk
 ##### Parameters ######
 
 Optional:
-
 `seriesId (int)` - if not set all series will be refreshed and scanned
 
 ---
@@ -72,7 +77,6 @@ Refresh rescan disk for a single series
 ##### Parameters ######
 
 Optional:
-
 `seriesId (int)` - if not set all series will be scanned
 
 ---
@@ -83,7 +87,6 @@ Search for one or more episodes
 ##### Parameters ######
 
 Required:
-
 `episodeIds (int[])` - one or more episodeIds in an array
 
 ---
@@ -94,9 +97,7 @@ Search for all episodes of a particular season
 ##### Parameters ######
 
 Required:
-
 `seriesId (int)`
-
 `seasonNumber (int)`
 
 ---
@@ -107,26 +108,30 @@ Search for all episodes in a series
 ##### Parameters ######
 
 Required:
-
 `seriesId (int)`
 
 ---
 
 ### DownloadedEpisodesScan ###
-Instruct Sonarr to scan the DroneFactoryFolder or a folder defined by the path variable.    
-Each file and folder in the DroneFactoryFolder is interpreted as separate download.   
+Instruct Sonarr to scan the `DroneFactoryFolder` or another folder defined by the `path` variable. 
+ 
+Each file and folder in the `DroneFactoryFolder` is interpreted as a separate download (job). 
 
 But a folder specified by the path variable is assumed to be a single download (job) and the folder name should be the release name.
 
-The downloadClientId can be used to support this API endpoint in conjunction with Completed Download Handling, so Sonarr knows that a particular download has already been imported.
+The `downloadClientId` can be used to support this API endpoint in conjunction with Completed Download Handling, so Sonarr knows that a particular download has already been imported. 
 
 ##### Parameters ######
 
 Optional:
-
 `path (string)`,   
-`downloadClientId (string)` (nzoid for sabnzbd, special 'drone' attribute value for nzbget, uppercase infohash for torrents),    
-`importMode (string)` = `Move` or `Copy` (Copy = Copy Or Hardlink depending on Sonarr configuration) Can be used to override the default Copy for torrents with external preprocessing/transcoding/unrar.
+`downloadClientId (string)` 
+    - nzoid for sabnzbd
+    - special 'drone' attribute value for nzbget
+    - uppercase infohash for torrents
+`importMode (string)` = `Move` or `Copy`
+    - `Copy` = `Copy` or `Hardlink` depending on Sonarr configuration
+    - Can be used to override the default `Copy` for torrents with external preprocessing/transcoding/unrar.
 
 ---
 
@@ -144,7 +149,7 @@ Instruct Sonarr to rename the list of files provided.
 
 ##### Parameters ######
 
-`files (int[])` (List of File IDs to rename)
+`files (int[])` List of File IDs to rename
 
 ---
 
@@ -153,4 +158,4 @@ Instruct Sonarr to rename all files in the provided series.
 
 ##### Parameters ######
 
-`seriesIds (int[])` (List of Series IDs to rename)
+`seriesIds (int[])` List of Series IDs to rename
