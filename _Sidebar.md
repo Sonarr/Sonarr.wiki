@@ -40,7 +40,8 @@
 
 ---
 
-**[[API]]**
+  **[API](/Sonarr/Sonarr/wiki/API)**
+
 * [[Calendar]]
 * [[Command]]
 * [[Diskspace]]
