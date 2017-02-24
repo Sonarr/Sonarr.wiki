@@ -1,7 +1,9 @@
 ## GET ##
 
-`api/command`
-`api/command/{id}`
+```
+api/command
+api/command/{id}
+```
 
 ##### Summary #####
 Queries the status of a previously started command, or all currently started commands.
