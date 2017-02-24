@@ -217,7 +217,7 @@ User=<service username>
 Group=<service group>
 
 Type=simple
-ExecStart=<path to mono> <path to NzbDrone.exe> -nobrowser
+ExecStart=<path to mono> --debug <path to NzbDrone.exe> -nobrowser
 TimeoutStopSec=20
 KillMode=process
 Restart=on-failure
