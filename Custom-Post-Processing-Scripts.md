@@ -10,7 +10,7 @@ Sonarr can execute a custom script when new episodes are imported or a series is
 
 | Environment Variable | Details |
 |---|---|
-| EventType | Grab|
+| EventType | Grab |
 | Series_Id | Internal ID of the series |
 | Series_Title | Title of the series |
 | Series_TvdbId | TVDB ID for the series |
@@ -18,9 +18,14 @@ Sonarr can execute a custom script when new episodes are imported or a series is
 | Release_EpisodeCount | Number of episodes in the release |
 | Release_SeasonNumber | Season number from release |
 | Release_EpisodeNumbers | Comma separated list of episode numbers |
+| Release_EpisodeAirDates | Air date from original network |
+| Release_EpisodeAirDatesUtc | Air Date with Time in UTC |
+| Release_EpisodeTitles | Pipe (`|`) separated list of episode titles |
 | Release_Title | NZB/Torrent title |
 | Release_Indexer | Indexer where the release was grabbed |
 | Release_Size | Size of the release reported by the indexer |
+| Release_Quality | Quality name from Sonarr |
+| Release_QualityVersion | 1 is the default, 2 for proper, 3+ could be used for anime versions |
 | Release_ReleaseGroup | Release Group, will not be set if it is unknown |
 
 ##### On Download/On Upgrade #####
@@ -28,6 +33,7 @@ Sonarr can execute a custom script when new episodes are imported or a series is
 | Environment Variable | Details |
 |---|---|
 | EventType | Download |
+| IsUpgrade | `True` when an an existing file is upgraded, otherwise `False` |
 | Series_Id | Internal ID of the series |
 | Series_Title | Title of the series |
 | Series_Path | Full path to the series |
@@ -48,6 +54,8 @@ Sonarr can execute a custom script when new episodes are imported or a series is
 | EpisodeFile_SceneName | Original release name |
 | EpisodeFile_SourcePath | Full path to the episode file that was imported |
 | EpisodeFile_SourceFolder | Full path to the folder the episode file was imported from |
+| DeletedFileRelativePaths | Pipe (`|`) separated list of files that were deleted to import this file |
+| DeletedFilePaths| Pipe (`|`) separated list of full paths for files that were deleted to import this file |
 
 ##### On Rename #####
 
