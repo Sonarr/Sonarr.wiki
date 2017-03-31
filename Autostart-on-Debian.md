@@ -124,7 +124,7 @@ If all is well, you should see the following outputs.
  
       ls -ld /opt/NzbDrone/
       drwxrwx--- 4 nzbdrone nzbdrone 4096 Nov 23 17:31 /opt/NzbDrone/  
-      ls -ld /home/sabnzbd
+      ls -ld /home/nzbdrone/
       drwxrwx--- 4 nzbdrone nzbdrone 4096 Nov 23 17:36 /home/nzbdrone
       ls -la /opt/NzbDrone/NzbDrone.exe
       -rwxrwx--- 1 nzbdrone nzbdrone 23552 Nov  6 13:05 /opt/NzbDrone/NzbDrone.exe
