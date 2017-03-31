@@ -112,13 +112,13 @@ Utilizing the '/bin/false' option will output what's seen below, when attempting
 
 Now, recursively edit the /opt/NzbDrone directory, and the home directory, to only allow read, write and executable access to the directory owner and other users in the same group as this directory.
 
-      chmod 770 /opt/NzbDrone -R
-      chmod 770 /home/nzbdrone -R
+      sudo chmod 770 /opt/NzbDrone -R
+      sudo chmod 770 /home/nzbdrone -R
 
 Add the directories to the group 'nzbdrone' and modify the owner to 'nzbdrone'
      
-      chown nzbdrone:nzbdrone /opt/NzbDrone -R
-      chown nzbdrone:nzbdrone /home/nzbdrone -R
+      sudo chown nzbdrone:nzbdrone /opt/NzbDrone -R
+      sudo chown nzbdrone:nzbdrone /home/nzbdrone -R
 
 If all is well, you should see the following outputs.
  
