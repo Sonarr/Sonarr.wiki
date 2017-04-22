@@ -26,8 +26,6 @@ Sonarr does a number of checks to verify that the download is acceptable for imp
 Once a file has passed all those checks it is imported,  if there is an existing file it is deleted, otherwise the episode file is moved and renamed (according to your naming rules). Once the file has been moved it removes the source folder as long as it is less than 70MB in size). **If no files are imported nothing is deleted**.
 
 ## Rename Options ##
-* {Edition Tags}
-* {IMDb Id}
 * {MediaInfo Audio}
 * {MediaInfo AudioChannels}
 * {MediaInfo AudioCodec}
@@ -36,9 +34,9 @@ Once a file has passed all those checks it is imported,  if there is an existing
 * {MediaInfo Video}
 * {MediaInfo VideoBitDepth}
 * {MediaInfo VideoCodec}
-* {Movie CleanTitle}
-* {Movie Title}
-* {Movie TitleThe}
+* {Series CleanTitle}
+* {Series Title}
+* {Series TitleThe}
 * {Original Filename}
 * {Original Title}
 * {Quality Full}
@@ -46,4 +44,3 @@ Once a file has passed all those checks it is imported,  if there is an existing
 * {Quality Real}
 * {Quality Title}
 * {Release Group}
-* {Release Year}
