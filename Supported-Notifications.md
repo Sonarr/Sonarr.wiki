@@ -1,42 +1,53 @@
-##Notifications##
+## Notifications
 
-###Pushalot###
+### Pushalot
+
 Website: https://pushalot.com/
 
-###PushBullet###
+### PushBullet
+
 Website: https://www.pushbullet.com/
 
-###NotifyMyAndroid###
+### NotifyMyAndroid
+
 Website: http://www.notifymyandroid.com/
 
-###Pushover###
+### Pushover
+
 Website: https://pushover.net/
 
-###Growl###
+### Growl
+
 Website: http://growl.info/
 
-###Prowl###
+### Prowl
+
 Website: http://www.prowlapp.com/
 
-###Email###
+### Email
+
 If you're using Gmail and have 2-factor authentication enabled you need to use an App Specific password: https://support.google.com/accounts/answer/185833
 
-##Media Centers##
+## Media Centers
  
-###Kodi (XBMC)###
+### Kodi (XBMC)
+
 Website: https://kodi.tv/
 
-###PlexServer###
+### PlexServer
+
 Website: https://plex.tv/
 
-###PlexClient###
+### PlexClient
+
 Website: https://plex.tv/
 
+## Others
 
-##Others##
+### CustomScript
 
-###CustomScript###
 More information: https://github.com/Sonarr/Sonarr/wiki/Custom-Post-Processing-Scripts
 
-###Slack via CustomScript###
+### Slack via CustomScript
+
 Sonarr notifications in Slack using curl: https://github.com/Sonarr/Sonarr/wiki/Sonarr-notifications-in-Slack-using-curl
