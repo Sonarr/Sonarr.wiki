@@ -5,8 +5,8 @@ These health checks are periodically performed performed by Sonarr and on certai
 
 #### Mono version is less than 3.10, upgrade for improved stability ####
 
-Sonarr is written in .Net and requires Mono to run. Versions of 3.10 and above resolved various stability issues we experienced in the past.
-Updating to at least version 3.10 is therefore highly recommended.
+Sonarr is written in .Net and requires Mono to run. Versions of 3.10 and above resolved various stability issues we experienced in the past and is considered the minimum supported version.   
+Mono version 4.x and higher are also available and provides a better experience on certain platforms.
 
 #### New update is available ####
 
