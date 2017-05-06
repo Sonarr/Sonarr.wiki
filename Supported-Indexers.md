@@ -78,6 +78,17 @@ Website: http://www.nyaa.se/
 
 Torrent Indexer for Japanese media (Anime) exclusively.
 
+**NEWS May 06, 2017** 
+According https://torrents.me/site/nyaa/ nyaa has been taken down by the author voluntarily without official statement. The site is permanently inaccessible.
+
+> Nyaa is down
+
+> Nyaa’s website is down since May 1, 2017. The whois records of Nyaa.se, Nyaa.eu and other Nyaa domains state the domains are deactivated. The anime torrent site shut down without an official statement about what happend to the site and it’s domain names. Later the site’s staff confirmed via IRC that the owner took it down voluntarily. Torrent users who can’t access the anime site discuss if Nyaa will return any time soon. Meanwhile many Nyaa se users are looking for Nyaa alternatives and join anime torrent sites like BakaBT, HorribleSubs and Tokyo Toshokan. HorribleSubs recommends to use magnet links for all Nyaa torrents.
+
+> The domains Nyaa.se and Nyaa.eu don’t have name servers set and do not point to a website at the moment.
+
+
+
 ### Rarbg ###
 
 Website: https://rarbg.to/
