@@ -136,3 +136,16 @@ Gets currently downloading info
   }
 ]
 ```
+
+## DELETE ##
+
+##### Summary #####
+Deletes an item from the queue and download client. Optionally blacklist item after deletion.
+
+##### Parameters ######
+
+Required:
+`id (int)` Unique ID of the command
+
+Optional:
+`blacklist (bool)` Set to 'true' to blacklist after delete
