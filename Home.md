@@ -20,6 +20,7 @@
 - [[Sorting and Renaming]]
 - [[Anime naming scheme]]
 - [[Monitoring Series and Episodes]]
+- [[RSS Sync]]
 
 ### Troubleshooting ###
 - [[AppData Directory]]
