@@ -205,7 +205,7 @@ Modern Linux systems have been updated to use the new systemd standard.  The met
 
 **Create the service file**
 
-Be sure to modify the user, group, mono path and install directory.
+_Be sure to modify the user, group, mono path and install directory._
 Create the file `sonarr.service` with the content:
 ```
 [Unit]
