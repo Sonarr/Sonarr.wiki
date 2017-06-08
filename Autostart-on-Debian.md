@@ -10,15 +10,14 @@ The instructions for Ubuntu/Debian did not seem to work for Debian very well, an
 
 NOTE: Make sure to remove any spaces before section that starts with "### BEGIN INIT INFO" and ends with "### END INIT INFO" failure to do so will result in errors like:
 
-> insserv: Script nzbdrone is broken: incomplete LSB comment. 
-> insserv: missing `Provides:' entry: please add.
-> insserv: missing `Required-Start:' entry: please add even if empty. 
-> insserv: missing `Required-Stop:'  entry: please add even if empty.
-> insserv: missing `Default-Start:'  entry: please add even if empty. 
-> insserv: missing `Default-Stop:'   entry: please add even if empty. 
-> insserv: Default-Start undefined, assuming empty start runlevel(s) for script "nzbdrone"  
+> insserv: Script nzbdrone is broken: incomplete LSB comment
+> insserv: missing `Provides:' entry: please add
+> insserv: missing `Required-Start:' entry: please add even if empty
+> insserv: missing `Required-Stop:'  entry: please add even if empty
+> insserv: missing `Default-Start:'  entry: please add even if empty
+> insserv: missing `Default-Stop:'   entry: please add even if empty
+> insserv: Default-Start undefined, assuming empty start runlevel(s) for script "nzbdrone"
 > insserv: Default-Stop  undefined, assuming empty stop  runlevel(s) for script "nzbdrone"
-
 
 ````bash
         
