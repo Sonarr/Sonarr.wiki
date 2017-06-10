@@ -87,6 +87,7 @@ According https://torrents.me/site/nyaa/ nyaa has been taken down by the author 
 
 > The domains Nyaa.se and Nyaa.eu don’t have name servers set and do not point to a website at the moment.
 
+Site has been recreated at http://www.nyaa.si/
 
 
 ### Rarbg ###
