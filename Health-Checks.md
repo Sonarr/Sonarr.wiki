@@ -74,6 +74,8 @@ Please verify that the user Sonarr runs under has the appropriate permissions.
 
 The Drone Factory is unreliable in various situations and has been replaced by Completed Download Handling and external API calls over a year ago. This functionality will be removed in a future version of Sonarr and should no longer be used.
 
+For occasional manual downloads use Wanted->Manual Import. For custom external imports such as after transcoding, use the API to signal Sonarr to scan a specific directory using the [DownloadedEpisodesScan](https://github.com/Sonarr/Sonarr/wiki/Command#downloadedepisodesscan) command.
+
 Please disable the Drone Factory:
 
 - Go to Settings->Download Clients
