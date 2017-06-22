@@ -127,7 +127,7 @@ The `downloadClientId` can be used to support this API endpoint in conjunction w
 
 ##### Parameters ######
 
-Optional:
+Optional:   
 `path (string)`   
 `downloadClientId (string)`   
     - nzoid for sabnzbd   
