@@ -36,6 +36,7 @@ Once a file has passed all those checks it is imported,  if there is an existing
 * {MediaInfo VideoCodec}
 * {Series CleanTitle}
 * {Series Title}
+* {Series Title The}
 * {Original Filename}
 * {Original Title}
 * {Quality Full}
