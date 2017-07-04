@@ -10,10 +10,6 @@ Several presets are available, but most require an API key to be accessible.
 
 Website: https://omgwtfnzbs.me/
 
-### Wombles ###
-
-Wombles Index is a free RSS feed that reports recent public releases. Wombles does not support (backlog) searches and thus can only be used to grab new releases as they are posted.
-
 ### Fanzub ###
 
 Website: <s>http://fanzub.com/</s>
@@ -26,10 +22,12 @@ Indexer for Japanese media (Anime) exclusively.
 
 ### Torznab ###
 
+Known indexers: hd4free.xyz, Anime Tosho and Nyaa Pantsu.
+
 Torznab is a wordplay on Torrent and Newznab. It uses the same structure and syntax as the Newznab API specification, but exposing torrent-specific attributes and .torrent files. Thus supports a recent rss feed AND backlog searching capabilities. The specification is not maintained and supported by the Newznab organization.
 (The same api specification is shared with nZEDb)
 
-At this point it's unlikely your favorite tracker supports this. In fact, atm there's only one. We'll update this post once we become aware of other trackers supporting it. Additionally you can use [Jackett](https://github.com/Jackett/Jackett). It acts as a Torznab proxy adding Toznab support for more than 100 torrent tackers.
+At this point it's unlikely your favorite tracker supports this. We'll update this post once we become aware of other trackers supporting it. Additionally you can use [Jackett](https://github.com/Jackett/Jackett). It acts as a Torznab proxy adding Toznab support for more than 100 torrent trackers, but uses website scraping instead of APIs.
 
 **Important/Disclaimer:** Many torrent trackers thrive on the community and may have rules in place that mandate site visits, karma, votes, comments and all. Please review your tracker rules and etiquette, keep your community alive.  
 We're not responsible if your account is banned for disobeying rules or accruing HnRs/low-ratio.
@@ -74,7 +72,7 @@ Website: none
 
 ### Nyaa ###
 
-Website: http://www.nyaa.se/
+Website: ~~http://www.nyaa.se/~~
 
 Torrent Indexer for Japanese media (Anime) exclusively.
 
@@ -104,9 +102,8 @@ Website: http://torrentleech.org/
 |-----------------|:-----------:|:--------:|:------:|:-------:|:-----:|:--------:|
 | **Usenet**      |             |          |        |         |       |          |
 | Newznab         |     Yes     |    Yes   |   Yes  |   Yes   |  Yes  |   Basic  |
-| Fanzub          |     Yes     |     -    |    -   |    -    |  Yes  |     -    |
+| ~~Fanzub~~      |     Yes     |     -    |    -   |    -    |  Yes  |     -    |
 | Omgwtfnzbs      |     Yes     |    Yes   |   Yes  |   Yes   |   -   |   Basic  |
-| Wombles         |     Yes     |     -    |    -   |    -    |   -   |     -    |
 | **Torrent**     |             |          |        |         |       |          |
 | Torznab         |     Yes     |    Yes   |   Yes  |   Yes   |Unknown|  Unknown |
 | TorrentRss      |     Yes     |     -    |    -   |    -    |   -   |     -    |
@@ -114,7 +111,6 @@ Website: http://torrentleech.org/
 | BroadcastheNet  |     Yes     |    Yes   |   Yes  |   Yes   |   -   |     -    |
 | HDBits          |     Yes     |    Yes   |   Yes  |   Yes   |Unknown|     -    |
 | IPTorrents      |     Yes     |     -    |    -   |    -    |   -   |     -    |
-| KickassTorrents |     Yes     |    Yes   |   Yes  |   Yes   |   -   |   Basic  |
-| Nyaa            |     Yes     |     -    |    -   |    -    |  Yes  |   Basic  |
+| ~~Nyaa~~        |     Yes     |     -    |    -   |    -    |  Yes  |   Basic  |
 | Rarbg           |     Yes     |    Yes   |   Yes  |   Yes   |   -   |     -    |
 | Torrentleech    |     Yes     |     -    |    -   |    -    |   -   |     -    |
