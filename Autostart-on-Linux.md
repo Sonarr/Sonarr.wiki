@@ -216,12 +216,12 @@ After=syslog.target network.target
 
 [Service]
 User=nzbdrone
-Group=%u
+Group=nzbdrone
 
 Type=simple
 PermissionsStartOnly=true
-ExecStartPre=/bin/mkdir -p %h/.config/NzbDrone
-ExecStartPre=/bin/chown %u:%u -R %h/.config/NzbDrone
+ExecStartPre=/bin/mkdir -p /home/nzbdrone/.config/NzbDrone
+ExecStartPre=/bin/chown nzbdrone:nzbdrone -R /home/nzbdrone/.config/NzbDrone
 ExecStart=/usr/bin/mono /opt/NzbDrone/NzbDrone.exe -nobrowser
 TimeoutStopSec=20
 KillMode=process
@@ -231,7 +231,7 @@ Restart=on-failure
 WantedBy=multi-user.target
 ```
 
-**Move the file to your systemd system directory**
+**Move the file to your system directory**
 
 Typically located in `/etc/systemd/system/`, **verify before proceeding**.  Will differ based on distribution.   
 For Ubuntu 16.04 it's `/etc/systemd/system/`.
