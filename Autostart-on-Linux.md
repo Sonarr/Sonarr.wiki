@@ -215,11 +215,15 @@ Description=Sonarr Daemon
 After=syslog.target network.target
 
 [Service]
-User=<service username>
-Group=<service group>
+User=nzbdrone
+Group=%u
 
 Type=simple
-ExecStart=<path to mono> --debug <path to NzbDrone.exe> -nobrowser
+PermissionsStartOnly=true
+-ExecStartPre=/usr/sbin/useradd %u
+ExecStartPre=/bin/mkdir -p /home/%u/.config
+ExecStartPre=/bin/chown %u:%u -R /home/%u
+ExecStart=/usr/bin/mono /opt/NzbDrone/NzbDrone.exe -nobrowser
 TimeoutStopSec=20
 KillMode=process
 Restart=on-failure
@@ -230,11 +234,11 @@ WantedBy=multi-user.target
 
 **Move the file to your systemd system directory**
 
-Typically located in `/usr/lib/systemd/system/`, **verify before proceeding**.  Will differ based on distribution.   
-For Ubuntu 16.04 it's `/lib/systemd/system/`.
+Typically located in `/etc/systemd/system/`, **verify before proceeding**.  Will differ based on distribution.   
+For Ubuntu 16.04 it's `/etc/systemd/system/`.
 
 ```bash
-mv sonarr.service /usr/lib/systemd/system/
+mv sonarr.service /etc/systemd/system/
 ```
 
 **Add Sonarr to startup**
