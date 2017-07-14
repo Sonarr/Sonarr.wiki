@@ -220,9 +220,8 @@ Group=%u
 
 Type=simple
 PermissionsStartOnly=true
--ExecStartPre=/usr/sbin/useradd %u
-ExecStartPre=/bin/mkdir -p /home/%u/.config
-ExecStartPre=/bin/chown %u:%u -R /home/%u
+ExecStartPre=/bin/mkdir -p %h/.config
+ExecStartPre=/bin/chown %u:%u -R %h/.config
 ExecStart=/usr/bin/mono /opt/NzbDrone/NzbDrone.exe -nobrowser
 TimeoutStopSec=20
 KillMode=process
