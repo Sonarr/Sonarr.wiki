@@ -61,10 +61,10 @@ This page provides a [JSON schema](http://json-schema.org/) for validating event
                     "title": { "type": "string" },
                     "airDate": { "type": "string", "format": "date" },
                     "airDateUtc": { "type": "string", "format": "date-time" },
-                    "quality": { "type": "string" },
-                    "qualityVersion": { "type": "integer", "minimum": 0 },
-                    "releaseGroup": { "type": "string" },
-                    "sceneName": { "type": "string" }
+                    "quality": { "type": "string", "description": "Deprecated: will be removed in a future version" },
+                    "qualityVersion": { "type": "integer", "minimum": 0, "description": "Deprecated: will be removed in a future version" },
+                    "releaseGroup": { "type": "string", "description": "Deprecated: will be removed in a future version" },
+                    "sceneName": { "type": "string", "description": "Deprecated: will be removed in a future version" }
                 }
             }
         },
