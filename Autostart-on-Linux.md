@@ -234,7 +234,7 @@ WantedBy=multi-user.target
 **Move the file to your system directory**
 
 Typically located in `/etc/systemd/system/`, **verify before proceeding**.  Will differ based on distribution.   
-For Ubuntu 16.04 it's `/etc/systemd/system/`.
+For Ubuntu 16.04 it's `/lib/systemd/system/`.
 
 ```bash
 mv sonarr.service /etc/systemd/system/
