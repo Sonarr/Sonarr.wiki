@@ -136,7 +136,7 @@ Optional:
 `downloadClientId (string)`   
     - nzoid for sabnzbd   
     - special 'drone' attribute value for nzbget   
-    - uppercase infohash for torrents   
+    - uppercase infohash for torrents
 `importMode (string)` = `Move` or `Copy`   
     - `Copy` = `Copy` or `Hardlink` depending on Sonarr configuration   
     - Can be used to override the default `Copy` for torrents with external preprocessing/transcoding/unrar.   
@@ -176,5 +176,3 @@ Instruct Sonarr to perform a backup of it's database and config file (nzbdrone.d
 ##### Parameters ######
 
 None
-
----
