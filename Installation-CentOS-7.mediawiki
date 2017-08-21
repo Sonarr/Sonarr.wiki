@@ -22,7 +22,10 @@ Please note these were the steps taken by an experienced user.
     wget http://update.sonarr.tv/v2/master/mono/NzbDrone.master.tar.gz
     tar -xvf ~/NzbDrone.master.tar.gz -C /opt/
     rm -f NzbDrone.master.tar.gz
-    mv /opt/NzbDrone /opt/sonarr/bin
+    mkdir /opt/sonarr
+    mkdir /opt/sonarr/bin
+    mv /opt/NzbDrone/* /opt/sonarr/bin
+    rm -rf /opt/NzbDrone
 
 *Change ownership of the install directory
 
