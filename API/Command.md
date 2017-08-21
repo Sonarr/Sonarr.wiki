@@ -167,3 +167,12 @@ Instruct Sonarr to rename all files in the provided series.
 ##### Parameters ######
 
 `seriesIds (int[])` List of Series IDs to rename
+
+### Backup ###
+Instruct Sonarr to perform a backup of it's database and config file (nzbdrone.db and config.xml)
+
+##### Parameters ######
+
+None
+
+---
