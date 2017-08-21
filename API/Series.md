@@ -206,13 +206,20 @@ Optional:
 `monitored (bool)`
 `addOptions (object)`
 
-`addOptions` is an object that contains two properties `ignoreEpisodesWithFiles` and `ignoreEpisodesWithoutFiles`:
+`addOptions` is an object that contains three properties
+
+- `ignoreEpisodesWithFiles`: Unmonitors any episodes with a file
+- `ignoreEpisodesWithoutFiles`: Unmonitors any episodes without a file
+- `searchForMissingEpisodes`: Searches for missing files after applying `ignoreEpisodesWithFiles` and `ignoreEpisodesWithoutFiles`
+
+*Note*: If all episodes are unmonitored via the options above the season will be unmonitored (unless it is the latest season)
 
 ```
 "addOptions":
 {
   "ignoreEpisodesWithFiles": true,
-  "ignoreEpisodesWithoutFiles": true
+  "ignoreEpisodesWithoutFiles": true,
+  "searchForMissingEpisodes": false
 }
 ```
 
