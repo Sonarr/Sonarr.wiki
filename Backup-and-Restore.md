@@ -51,4 +51,12 @@ _Restoring to an OS that uses different paths won't work (Windows to Linux, Linu
     cp -f /tmp/nzbdrone_backup/* /usr/local/nzbdrone/var/.config/NzbDrone/
     ```
 
-6. Start Sonarr  
+6. Then update permissions on the files
+
+    ```
+    cd /usr/local/nzbdrone/var/.config/NzbDrone/
+    chown -R nzbdrone:users *
+    chmod -R 0644 *
+    ```
+
+7. Start Sonarr 
