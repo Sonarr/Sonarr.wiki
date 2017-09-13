@@ -37,7 +37,7 @@ Press <kbd>Ctrl</kbd>+<kbd>X</kbd> then <kbd>y</kbd> to save (assuming you're us
 
 1) `sudoedit /etc/init.d/nzbdrone`
 
-2) Paste the following:
+2) Paste the following: (change the user/group to not be root. See the security note in the next section.)
 ```bash	
 
     #!/bin/bash
@@ -144,6 +144,8 @@ Note: May need to run `sudo ln -s /usr/lib/insserv/insserv /sbin/insserv` first 
 5) `sudo /etc/init.d/nzbdrone start`
 
 Note: The script by default runs as root. I suggest adding an nzbdrone user (`useradd -m -d /var/lib/nzbdrone --gid nogroup nzbdrone`) and adjusting the script so that RUNASUSER=nzbdrone & RUNASGROUP=nogroup.
+
+Please see [here](https://github.com/Sonarr/Sonarr/wiki/Autostart-on-Debian) for a security note.
 
 ### Method 3: init.d script (Debian)###
 
