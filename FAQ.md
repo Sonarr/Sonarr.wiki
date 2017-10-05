@@ -4,8 +4,9 @@
 Sonarr doesn't actively search for any episodes on its own; it uses the indexer's latest releases to find recently posted episodes. It does this using the indexer's **RSS feeds**, which typically include the last 100 uploads to the indexer. By default Sonarr will download the latest RSS feeds every 15 minutes. Because of this, Sonarr is designed to be installed on a system that is running most of the time. However, for indexers supporting 'pages', Sonarr will fetch older pages in the rss feed in an attempt to cover the gap when it has been offline for a few hours.
 
 **Active searching** (via the indexer's API) is only done in a few situations:
-* When the user clicks the _Automatic_ or _Manual Search_ buttons on a specific episode, season, or series.
-* When a user adds a show using the _"Add and Search"_ button. _(New behavior as of March 2015)_
+* Clicking the _Automatic_ or _Manual Search_ buttons on a specific episode, season, or series.
+* Adding a show using the _Add and Search_ button.
+* Using Wanted -> Missing or Wanted -> Cutoff Unmet to do multiple searches.
 
 ### Why didn't Sonarr grab an episode I was expecting?  ###
 First, make sure you read and understand the section above called _"How does Sonarr find episodes?"_ Second, make sure at least one of your indexers has the episode you were expecting to be grabbed.
