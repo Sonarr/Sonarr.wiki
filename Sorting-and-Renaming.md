@@ -5,7 +5,7 @@
 
 **Completed TV Download Folder:** Completed folder that only contains TV shows
 
-**Drone Factory:** This needs to be the same as the Completed Download Folder (you should never use a folder that contains sorted and renamed episodes) *Deprecated*
+**Drone Factory:** *Deprecated* This needs to be the same as the Completed Download Folder (you should never use a folder that contains sorted and renamed episodes)
 
 **Sorted TV Folder:** Final folder that contains your sorted and renamed episodes (in their respective series folders)
 
