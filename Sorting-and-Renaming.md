@@ -18,6 +18,16 @@ Sonarr does a number of checks to verify that the download is acceptable for imp
 
 Once a file has passed all those checks it is imported, if there is an existing file it is deleted, otherwise the episode file is moved and renamed (according to your naming rules). Once the file has been moved it removes the source folder as long as it is less than 70MB in size). **If no files are imported nothing is deleted**.
 
+## Remote Path Mapping ##
+
+Combines with Complete Download Handling to tell Sonarr to use a different path for importing files from your download client, useful when Sonarr and your download client are on different machines.
+
+`Host` must match the host set for the download client within Sonarr (Settings -> Download Clients)
+
+`Remote Path` path as reported by your download client
+
+`Local Path` path Sonarr can access. Sonarr will not mount any files directly, they must be synced over or the remote path mounted in some way (SMB, NFS, sshfs, etc). If you sync the files from a remote location ensure that the files are not visible and/or treated as video files (change the extension)
+
 ## Rename Options ##
 * {MediaInfo Audio}
 * {MediaInfo AudioChannels}
