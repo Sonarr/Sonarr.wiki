@@ -106,7 +106,7 @@ exit 0
 
     useradd nzbdrone
     or 
-    useradd --system radarr (if following the security note in the next section)
+    useradd --system nzbdrone (if following the security note in the next section)
 
 **Start Sonarr**
 
