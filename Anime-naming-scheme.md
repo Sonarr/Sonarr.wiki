@@ -1,4 +1,4 @@
-#Anime naming scheme
+# Anime naming scheme
 
 Renaming your files, of course, depends on your personal preference. Many users though wonder about how they can make their anime work with Kodi or Plex. While usual tv gets released by the scene in a perfectly parsable way for your htpc, anime does not. The solution is simple though, just rename your anime to tvdb-style.
 
