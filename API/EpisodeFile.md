@@ -16,7 +16,7 @@ Required:
     {
         "seriesId": 1,
         "seasonNumber": 1,
-        "path": "C:\\Test\Breaking Bad\\Season 01\\Breaking Bad - S01E01 - Pilot [Bluray 720p].mkv",
+        "path": "C:\\Test\\Breaking Bad\\Season 01\\Breaking Bad - S01E01 - Pilot [Bluray 720p].mkv",
         "size": 2183157756,
         "dateAdded": "2013-05-29T10:42:05.1335301Z",
         "sceneName": "",
@@ -49,7 +49,7 @@ Required:
 {
     "seriesId": 1,
     "seasonNumber": 1,
-    "path": "C:\\Test\Breaking Bad\\Season 01\\Breaking Bad - S01E01 - Pilot [Bluray 720p].mkv",
+    "path": "C:\\Test\\Breaking Bad\\Season 01\\Breaking Bad - S01E01 - Pilot [Bluray 720p].mkv",
     "size": 2183157756,
     "dateAdded": "2013-05-29T10:42:05.1335301Z",
     "sceneName": "",
