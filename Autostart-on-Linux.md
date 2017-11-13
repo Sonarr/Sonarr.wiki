@@ -66,8 +66,8 @@ Press <kbd>Ctrl</kbd>+<kbd>X</kbd> then <kbd>y</kbd> to save (assuming you're us
     PIDDIR=/var/run/${NAME}
     PIDFILE=${PIDDIR}/${NAME}.pid
      
-    RUNASUSER=root
-    RUNASGROUP=root
+    RUNASUSER=sonarr
+    RUNASGROUP=sonarr
     RUNAS=$RUNASUSER:$RUNASGROUP
 
     DATADIR=/home/$RUNASUSER/
