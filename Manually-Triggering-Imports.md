@@ -2,6 +2,8 @@
 
 ## Disable Drone Factory Folder Scanning ##
 
+**Deprecated** Drone Factory is deprecated and should be disabled, use "Wanted" -> "Manual Import" to manually import arbitrary directories. See the [Wiki](https://github.com/Sonarr/Sonarr/wiki/Health-Checks#drone-factory-is-deprecated) for more information.
+
 You can disable Drone Factory folder scanning via the advanced setting "Drone Factory Interval" on the download client settings page, by setting it to zero.
 
 ## Post Processing Script ##
