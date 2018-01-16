@@ -1,6 +1,6 @@
 ## What is it?
 
-Sonarr relies on RSS feeds to automate grabbing of releases as they are posted, for both newly aired episodes as well as previously aired releases being released or re-released. The RSS feed is the latest releases from a site, typically between 50 and 100 releases, though some sites provider more and some less. The RSS feed is comprised of all releases recently available, including releases for series you do not follow, if you look at debug logs you will see these releases being processed, which is completely normal.
+Sonarr relies on RSS feeds to automate grabbing of releases as they are posted, for both newly aired episodes as well as previously aired releases being released or re-released. The RSS feed is the latest releases from a site, typically between 50 and 100 releases, though some sites provide more and some less. The RSS feed is comprised of all releases recently available, including releases for series you do not follow, if you look at debug logs you will see these releases being processed, which is completely normal.
 
 ## The interval
 
