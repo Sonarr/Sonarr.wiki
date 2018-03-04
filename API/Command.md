@@ -176,3 +176,12 @@ Instruct Sonarr to perform a backup of it's database and config file (nzbdrone.d
 ##### Parameters ######
 
 None
+
+---
+
+### missingEpisodeSearch ###
+Instruct Sonarr to perform a backlog search of missing episodes (Similar functionality to CouchPotato)
+
+##### Parameters ######
+
+None
