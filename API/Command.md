@@ -180,7 +180,7 @@ None
 ---
 
 ### missingEpisodeSearch ###
-Instruct Sonarr to perform a backlog search of missing episodes (Similar functionality to CouchPotato)
+Instruct Sonarr to perform a backlog search of missing episodes (Similar functionality to Sickbeard)
 
 ##### Parameters ######
 
