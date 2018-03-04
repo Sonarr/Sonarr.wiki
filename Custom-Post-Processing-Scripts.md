@@ -15,7 +15,7 @@ Sonarr can execute a custom script when new episodes are imported or a series is
 | sonarr_series_title | Title of the series |
 | sonarr_series_tvdbid | TVDB ID for the series |
 | sonarr_series_tvmazeid | TVMaze ID for the series |
-| sonarr_series_imdb | IMDB ID for the series |
+| sonarr_series_imdbid | IMDB ID for the series |
 | sonarr_series_type | Type of the series, Anime, Daily or Standard |
 | sonarr_release_episodecount | Number of episodes in the release |
 | sonarr_release_seasonnumber | Season number from release |
