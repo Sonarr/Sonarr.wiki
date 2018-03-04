@@ -65,3 +65,9 @@ $sonarr_seriesid = $env:sonarr_series_id
 $params = @{"name"="RescanSeries";"seriesId"="$sonarr_seriesid";} | ConvertTo-Json
 Invoke-WebRequest -Uri http://SONARRIP:SONARRPORT/api/command?apikey=SONARRAPIKEY -Method POST -Body $params
 ```
+
+### Linux Curl missingEpisodeSearch example
+A backlog search example which uses `curl` to instruct Sonarr to search and download all missing episodes.
+```
+curl -d '{name: "missingEpisodeSearch"}' -H "Content-Type: application/json" -X POST http://SONARRIP:SONARRPORT/api/command?apikey=SONARRAPIKEY
+```
