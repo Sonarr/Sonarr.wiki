@@ -125,7 +125,7 @@ FreeNAS 9.3 now has a one-click Sonarr [plugin] (http://doc.freenas.org/9.3/free
 
 **(2)** Click on the `Community` tab in Package Center and you will find Sonarr listed there.
 
-**NOTE:** You must install Mono first (also found in the Synocommunity repo.) AND make sure to give the `sc-media` group read/write access to both your download folders and your media folders. Mono is currently listed as beta and will only be visible after you enable "I want to see beta versions" in Package Manager settings.
+**NOTE:** You must install Mono first (also found in the Synocommunity repo.) AND make sure to give the `sc-download` group read/write access to both your download folders and your media folders. Mono is currently listed as beta and will only be visible after you enable "I want to see beta versions" in Package Manager settings.
 
 ### NETGEAR ReadyNAS ###
 
