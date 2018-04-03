@@ -11,7 +11,6 @@ Sonarr's AppData folder contains the the databases for logs and general app info
 
 ##### Synology #####
 `/usr/local/nzbdrone/var/.config/NzbDrone`
-
 `/volume1/@appstore/nzbdrone/var/.config/NzbDrone`
 
 ##### QNAP #####
