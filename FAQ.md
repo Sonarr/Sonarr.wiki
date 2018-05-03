@@ -28,7 +28,13 @@ This can be for various reasons, but the most common is, Sonarr is running as a 
 1.  Sonarr runs under the SYSTEM account by default which doesn't have access to protected remote file shares.
 	
 	**Solutions:**
-	- Run Sonarr's service as another user that has access to that share [How to change a service's user account](http://www.microsoft.com/resources/documentation/windows/xp/all/proddocs/en-us/sys_srv_logon_user.mspx?mfr=true)
+	- Run Sonarr's service as another user that has access to that share
+    	1. Open Control Panel
+    	1. Open Administrative Tools > Services (Under the System and Security category if applicable)
+    	1. Stop the NzbDrone service
+    	1. Open the Properties > Log On dialog
+    	1. Change the service user account to the target user account
+    	1. Start the NzbDrone service
 	- Run NzbDrone.exe using the Startup Folder
 	
 
