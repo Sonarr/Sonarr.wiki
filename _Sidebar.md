@@ -25,6 +25,7 @@
 * [[Anime naming scheme]]
 * [[Monitoring Series and Episodes]]
 * [[RSS Sync]]
+* [[Indexer Seed Ratio]]
 
 ---
 
