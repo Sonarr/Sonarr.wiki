@@ -20,6 +20,7 @@ Puts NZB into a folder to be picked up by an external tool.
 Will watch another folder to check for completed downloads.
 
 ## Torrent ##
+For information on the indexer seed ratio feature, see: [[Indexer Seed Ratio]]
 
 ### Deluge ###
 
