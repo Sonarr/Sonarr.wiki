@@ -18,5 +18,5 @@ O = Not available
 | Torrent Blackhole | O | O |
 | Download Station | O | O |
 | Transmission | X | X |
-| uTorrent | X | ? |
+| uTorrent | X | X |
 | Vuze | X | X |
