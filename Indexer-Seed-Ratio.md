@@ -19,4 +19,4 @@ O = Not available
 | Download Station | O | O |
 | Transmission | X | X |
 | uTorrent | X | ? |
-| Vuze | ? | ? |
+| Vuze | X | X |
