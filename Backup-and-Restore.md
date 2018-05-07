@@ -58,5 +58,7 @@ _Restoring to an OS that uses different paths won't work (Windows to Linux, Linu
     chown -R nzbdrone:users *
     chmod -R 0644 *
     ```
+On some installations, the user is different:
+`chown -R sc-nzbdrone:nzbdrone *`
 
 7. Start Sonarr 
