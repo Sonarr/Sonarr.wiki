@@ -155,8 +155,6 @@ Run the Test on the indexer to force Sonarr to recheck the indexer, please note 
 
 #### Missing root folder ####
 
-_**TODO**_
-
 This message may appear if a previous root folder is no longer used. To remove old root folders:
 
 1. Begin adding a new Series by searching for a name, but do not submit
