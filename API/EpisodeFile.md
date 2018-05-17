@@ -98,10 +98,7 @@ JSON body with quality. For example:
 { 
   "quality": {
     "quality": {
-      "id": 8,
-      "name": "WEBDL-480p",
-      "source": "web",
-      "resolution": 480
+      "id": 8
     },
     "revision": {
       "version": 1,
