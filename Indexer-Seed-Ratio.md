@@ -6,7 +6,7 @@ This feature only applies to torrent clients as Usenet downloads do not seed.
 Due to limited APIs in some clients, Sonarr is not able to its magic in all clients. Please see the table for compatibility with your client.
 
 | Client | Seed ratio | Seed time |
-| ---- | ---- | ---- |
+| :----: | :----: | :----: |
 | Deluge | Yes | No |
 | Hadouken | No | No |
 | qBittorrent | No | No |
