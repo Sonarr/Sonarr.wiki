@@ -1,11 +1,9 @@
-Indexer seed ratio/seed time is an **upcoming** feature in Sonarr that allows you to set a target seed ratio or time before a torrent gets removed from your client.
-
-This feature only applies to torrent clients as Usenet downloads do not seed.
+Indexer seed ratio/time is an **upcoming** feature in Sonarr that allows you to set a target seed ratio or time when the torrent is sent to the client, to allow finer control of when a torrent gets removed. 
 
 ## Compatibility
-Due to limited APIs in some clients, Sonarr is not able to its magic in all clients. Please see the table for compatibility with your client.
+Sonarr is only able to set the seed ratio/time on clients that support setting this value via their API when the torrent is added. See the table below for client compatibility.
 
-|       Client      | Seed Ratio | Seed Time  |
+| Client            | Ratio      | Time       |
 | ----------------- | :--------: | :--------: |
 | Deluge            | Yes        | -          |
 | Hadouken          | -          | -          |
