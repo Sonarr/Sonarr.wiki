@@ -11,12 +11,12 @@ O = Not available
 
 | Client | Seed ratio | Seed time |
 | ---- | ---- | ---- |
-| Deluge | X | O |
-| Hadouken | O | O |
-| qBittorrent | O | O |
-| rTorrent | O | O |
-| Torrent Blackhole | O | O |
-| Download Station | O | O |
-| Transmission | X | X |
-| uTorrent | X | X |
-| Vuze | X | X |
+| Deluge | Yes | - |
+| Hadouken | Yes | - |
+| qBittorrent | - | - |
+| rTorrent | - | - |
+| Torrent Blackhole | - | - |
+| Download Station | - | - |
+| Transmission | Yes | Yes |
+| uTorrent | Yes | Yes |
+| Vuze | Yes | Yes |
