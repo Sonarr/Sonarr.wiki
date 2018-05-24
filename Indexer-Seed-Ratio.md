@@ -11,7 +11,7 @@ O = Not available
 
 | Client | Seed ratio | Seed time |
 | ---- | ---- | ---- |
-| Deluge | X | O |
+| Deluge | - [X] | O |
 | Hadouken | O | O |
 | qBittorrent | O | O |
 | rTorrent | O | O |
