@@ -5,18 +5,14 @@ This feature only applies to torrent clients as Usenet downloads do not seed.
 ## Compatibility
 Due to limited APIs in some clients, Sonarr is not able to its magic in all clients. Please see the table for compatibility with your client.
 
-X = Available  
-O = Not available  
-? = Unknown  
-
 | Client | Seed ratio | Seed time |
 | ---- | ---- | ---- |
-| Deluge | Yes | - |
-| Hadouken | Yes | - |
-| qBittorrent | - | - |
-| rTorrent | - | - |
-| Torrent Blackhole | - | - |
-| Download Station | - | - |
+| Deluge | Yes | No |
+| Hadouken | No | No |
+| qBittorrent | No | No |
+| rTorrent | No | No |
+| Torrent Blackhole | No | No |
+| Download Station | No | No |
 | Transmission | Yes | Yes |
 | uTorrent | Yes | Yes |
 | Vuze | Yes | Yes |
