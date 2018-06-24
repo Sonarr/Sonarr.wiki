@@ -15,7 +15,7 @@ Optional:
 
 `page (int)` - 1-indexed Default: 1
 
-`pageSize (int)` - Default: 15
+`pageSize (int)` - Default: 10
 
 `sortDir (string)` - `asc` or `desc` - Default: asc
 
