@@ -47,7 +47,7 @@ _Restoring to an OS that uses different paths won't work (Windows to Linux, Linu
 5. Execute the following commands:
 
     ```
-    rm -r /usr/local/nzbdrone/var/.config/NzbDrone/nzbdrone.db-*
+    rm -r /usr/local/nzbdrone/var/.config/NzbDrone/nzbdrone.db*
     cp -f /tmp/nzbdrone_backup/* /usr/local/nzbdrone/var/.config/NzbDrone/
     ```
 
