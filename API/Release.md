@@ -8,8 +8,8 @@ Required:
 ##### Response #####
 ```JSON
 [
-{
-	"guid": "a5a4a6a7-f7c9-4ff0-b3c4-b8dea9ed965b",
+  {
+    "guid": "a5a4a6a7-f7c9-4ff0-b3c4-b8dea9ed965b",
     "quality": {
       "quality": {
         "id": 4,
