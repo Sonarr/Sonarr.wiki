@@ -37,7 +37,7 @@ Mono doesn't support intermediate certificates, which results in a broken chain 
 
 ### Converting key/cert to pvk on windows
 
-  1. Download the [PVK Conversion Tool](http://www.drh-consultancy.demon.co.uk/pvk.html) (near the bottom) and extract it.
+  1. Download the [PVK Conversion Tool](http://products.secureserver.net/forms/pvk.zip) and extract it.
 
   3. Run pvk.exe via Command Prompt:
 
