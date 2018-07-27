@@ -19,6 +19,8 @@ Optional:
 
 `sortDir (string)` - `asc` or `desc` - Default: asc
 
+`episodeId (int)` - Filters to a specific episode ID
+
 ##### Returns JsonArray ######
 
 ````JSON
