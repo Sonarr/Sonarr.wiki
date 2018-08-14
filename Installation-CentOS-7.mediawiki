@@ -47,6 +47,9 @@ Please note these were the steps taken by an experienced user.
     WantedBy=multi-user.target
     EOF
 
+*Reload the systemd unit files
+
+    systemctl daemon-reload
 
 *Add firewall exceptions if the firewall is enabled
 
