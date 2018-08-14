@@ -8,10 +8,6 @@ Website: https://pushalot.com/
 
 Website: https://www.pushbullet.com/
 
-### NotifyMyAndroid
-
-Website: http://www.notifymyandroid.com/
-
 ### Pushover
 
 Website: https://pushover.net/
