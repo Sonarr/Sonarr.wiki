@@ -33,7 +33,7 @@ Please note these were the steps taken by an experienced user.
 
 *Create your systemd unit file
 
-    tee /usr/lib/systemd/system/sonarr.service << EOF
+    tee /etc/systemd/system/sonarr.service << EOF
     [Unit]
     Description=Sonarr Daemon
     After=syslog.target network.target
