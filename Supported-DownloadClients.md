@@ -67,4 +67,4 @@ Website:  https://www.synology.com/en-global/knowledgebase/DSM/help/DownloadStat
 
 ### Hadouken
 
-Website:  http://docs.hdkn.net/en/latest/index.html
+Website:  https://github.com/hadouken/hadouken
