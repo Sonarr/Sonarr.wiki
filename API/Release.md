@@ -19,6 +19,7 @@ Required:
     },
     "age": 0,
     "size": 0,
+	"indexerId": 5,
     "indexer": "Wombles",
     "releaseGroup": "YesTV",
     "title": "The.Devils.Ride.S03E01.720p.HDTV.x264-YesTV",
@@ -51,6 +52,7 @@ Adds a previously searched release to the download client, if the release is sti
 
 ##### Parameters #####
 `guid (string)`
+`indexerId (int)`
 
 ##### Returns JsonObject ######
 
@@ -67,6 +69,7 @@ Adds a previously searched release to the download client, if the release is sti
     },
     "age": 0,
     "size": 0,
+	"indexerId": 5,
     "indexer": "Wombles",
     "releaseGroup": "YesTV",
     "title": "The.Devils.Ride.S03E01.720p.HDTV.x264-YesTV",
