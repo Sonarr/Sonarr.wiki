@@ -44,7 +44,6 @@
 
   **[API](/Sonarr/Sonarr/wiki/API)**
 
-* [[Tag]]
 * [[Calendar]]
 * [[Command]]
 * [[Diskspace]]
@@ -63,3 +62,4 @@
 * [[Series-Lookup]]
 * [[System-Status]]
 * [[System-Backup]]
+* [[Tag]]
