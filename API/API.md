@@ -56,6 +56,7 @@ Where:
 - [[Series-Lookup]]
 - [[System-Status]]
 - [[System-Backup]]
+- [[Tag]]
 
 ## EXAMPLES
 ### Powershell POST RescanSeries example
