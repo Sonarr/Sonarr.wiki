@@ -8,7 +8,7 @@ Many presets are available, but most require an API key to be accessible.
 
 ### Omgwtfnzbs ###
 
-This indexer *also* supports newznab, which is available as a Newznab preset.
+This indexer *also* supports newznab and is available as one of the above presets.
 
 Website: https://omgwtfnzbs.me/
 
