@@ -4,9 +4,11 @@
 
 Newznab is a standardized API used by many usenet indexing sites.
 
-Several presets are available, but most require an API key to be accessible.
+Many presets are available, but most require an API key to be accessible.
 
 ### Omgwtfnzbs ###
+
+This indexer *also* supports newznab, which is available as a Newznab preset.
 
 Website: https://omgwtfnzbs.me/
 
