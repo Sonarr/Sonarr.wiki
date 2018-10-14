@@ -40,17 +40,17 @@ Press <kbd>Ctrl</kbd>+<kbd>X</kbd> then <kbd>y</kbd> to save (assuming you're us
 2) Paste the following: (change the user/group to not be root. See the security note in the next section.)
 ```bash	
 
-    #!/bin/bash
+#!/bin/bash
      
-    ### BEGIN INIT INFO
-    # Provides:          nzbdrone
-    # Required-Start:    $local_fs $network $remote_fs
-    # Required-Stop:     $local_fs $network $remote_fs
-    # Default-Start:     2 3 4 5
-    # Default-Stop:      0 1 6
-    # Short-Description: nzbdrone
-    # Description:       Sonarr
-    ### END INIT INFO
+### BEGIN INIT INFO
+# Provides:          nzbdrone
+# Required-Start:    $local_fs $network $remote_fs
+# Required-Stop:     $local_fs $network $remote_fs
+# Default-Start:     2 3 4 5
+# Default-Stop:      0 1 6
+# Short-Description: nzbdrone
+# Description:       Sonarr
+### END INIT INFO
      
     . /lib/lsb/init-functions
      
