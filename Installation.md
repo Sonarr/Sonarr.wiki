@@ -70,18 +70,6 @@ mono 3.10 is included for x86/x64 in our repo (mirrored from Xamarin's). Some pl
 
 	http://localhost:8989
 
-### Ubuntu / Automated PlexGuide Installer ###
-
-NOTE: PlexGuide Installs Docker on your Machine
-
-1. Install PlexGuide from [https://plexguide.com](https://plexguide.com) - [GITHUB](https://github.com/Admin9705/PlexGuide.com-The-Awesome-Plex-Server) on a Clean UB16/UB18 machine
-2. Select "Program Suite Installer"
-3. Type either sonarr, sonarr4k ,or sonarrhdr
-4. Sonarr will install in under 15 seconds
-5. Follow screen instructions on how to access (example sonarr - sonarr.domain.com, ipv4:8989, domain:8989)
-
-![](https://plexguide.com/news/wp-content/uploads/2018/08/Snip20180824_88.png)
-
 ### Arch Linux ###
 Available in AUR:
 - Master: https://aur.archlinux.org/packages/sonarr/
