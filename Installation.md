@@ -50,9 +50,8 @@ mono 3.10 is included for x86/x64 in our repo (mirrored from Xamarin's). Some pl
 	sudo apt-get install libmono-cil-dev
 
 **Add Sonarr's repository to your software source**
-       
 
-    sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 0xFDA5DFFC
+    sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 0xa236c58f409091a18aca53cbebff6b99d9b78493
     sudo echo "deb http://apt.sonarr.tv/ master main" | sudo tee /etc/apt/sources.list.d/sonarr.list
 
 *If you have issues with the repo being https you can install the `apt-transport-https` package or switch to http*
