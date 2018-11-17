@@ -63,6 +63,7 @@ _A modern version of Mono is required, use their [instructions and repositories]
 Available in AUR:
 - Master: https://aur.archlinux.org/packages/sonarr/
 - Develop: https://aur.archlinux.org/packages/sonarr-develop/
+- Phantom (v3 preview): https://aur.archlinux.org/packages/sonarr-phantom/
 - Develop (compile-it-yourself): https://aur.archlinux.org/packages/sonarr-git/
 
 
