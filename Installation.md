@@ -35,7 +35,7 @@ Running Sonarr in a Docker container eases setup and reduces package installatio
 # Linux #
 
 ## Mono ##
-_A modern version of Mono is required, use their [instructions and repositories](https://www.mono-project.com/download/stable/#download-lin)to install it._
+_A modern version of Mono is required, use their [instructions and repositories](https://www.mono-project.com/download/stable/#download-lin) to install it._
 
 ### Debian/Ubuntu ###
 
