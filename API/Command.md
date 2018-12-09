@@ -171,7 +171,7 @@ Instruct Sonarr to rename all files in the provided series.
 ---
 
 ### Backup ###
-Instruct Sonarr to perform a backup of it's database and config file (nzbdrone.db and config.xml)
+Instruct Sonarr to perform a backup of its database and config file (nzbdrone.db and config.xml)
 
 ##### Parameters ######
 
