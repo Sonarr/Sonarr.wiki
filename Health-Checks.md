@@ -24,7 +24,7 @@ This means Sonarr will be unable to update itself. You'll have to update Sonarr 
 #### Updating will not be possible to prevent deleting AppData on Update ####
 
 Sonarr detected that AppData folder for your Operating System is located inside the directory that contains the Sonarr binaries. Normally it would be ```C:\ProgramData``` for Windows and, ```~/.config``` for linux.   
-Please look at System -> Info to see the current AppData & Startup directories.
+Please look at System -> About to see the current AppData & Startup directories.
 
 This means Sonarr will be unable to update itself without risking data-loss.
 
