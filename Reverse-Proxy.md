@@ -85,4 +85,4 @@ Reload Nginx: `nginx -s reload`
 ## Variant 2: Editing the configuration file
 1. Open file ~/.config/NzbDrone/config.xml
 2. Add entry <UrlBase>your/desired/path</UrlBase>
-NB Note that UrlBase doesn't start with a slash otherwise it wont work!
+<br/>NB Note that UrlBase doesn't start with a slash otherwise it wont work!
