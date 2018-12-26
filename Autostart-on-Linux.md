@@ -1,3 +1,12 @@
+1. [Upstart (/etc/init)](#method-1-upstart-ubuntu-based-distros-prior-to-1604)
+2. [LSB style init-script (/etc/init.d)](#method-2-lsb-style-init-script-debianubuntu)
+3. [init.d script (Debian)](#method-3-initd-script-debian)
+4. [RC.Local](#method-4-rclocal)
+5. [Systemd](#method-5-systemd)
+6. [FreeBSD/FreeNAS](#freebsdfreenas)
+
+***
+
 ### Method 1: Upstart (Ubuntu based distros prior to 16.04)
 Using Upstart allows for more advanced features, such as start/stop and automatic restart if it crashes.
 
@@ -147,69 +156,29 @@ Note: The script by default runs as root. I suggest adding an nzbdrone user (`us
 
 Please see [here](https://github.com/Sonarr/Sonarr/wiki/Autostart-on-Debian) for a security note.
 
-### Method 3: init.d script (Debian)###
+### Method 3: init.d script (Debian)
 
-Please see [here](https://github.com/Sonarr/Sonarr/wiki/Autostart-on-Debian).
-
+Please see [here](https://github.com/Sonarr/Sonarr/wiki/Autostart-on-Debian) for an alternate init.d script.
 
 ### Method 4: RC.Local
+
 **Please Note: This is not the most elegant solution but it works**
-***
+
 **This Method Provided by:** protocol77
 
-This Guide is to help those who would like to use linux to run Sonarr at time of writing this there is not "Install As Service" option like with the Windows Build so this needs to be done until a better alternative is found i have personally tested it so you should have no issues if you do please post in the Sonarr Forums (https://forums.sonarr.tv/) and someone will try and help you.
+Please see [RC.Local Alternative](https://github.com/Sonarr/Sonarr/wiki/RC.Local-Alternative-How-To's)
 
-**First **
-make sure Sonarr is installed you can go here to find out how to do that https://github.com/Sonarr/Sonarr/wiki/Installation
+### Method 5: Systemd
 
-Next I created a .sh or batch file to automate the process of type "sudo mono /opt/NzbDrone/NzbDrone.exe"
-Here is a link to the batch file so it saves you all from having to do this even though it was easy if you open in a text editor you will see
-
-**Batch File:** (Just Hit Download to grab it)
-http://goo.gl/4c8yWg
-
-Next there are two ways of doing this 
-
-**Method One:**
-
-is using rc.local you do this by opening a terminal windows and typing (without quotes) "sudo nano /etc/rc.local" (or if easier you can use a text editor like gedit, pluma, leafpad whatever you have just replace the nano part with what you want
-
-Once this is open go to the bottom and just above where it says "exit 0" type the following for eg.
-
-/bin/sh /home/server/Desktop/NzbDrone.sh
-
-mine was saved to my desktop on my linux machine you will need to edit this to wherever you put the NzbDrone.sh file you downloaded above but remember to keep the /bin/sh first then a space then the rest
-
-**Method Two:** (With Screenshots)
-
-Go to your menu and find the application to set startup items this may be called many things mine was called Session And Startup
-
-http://i.imgur.com/qqw8ghT.png
-
-Once this is open i went to Application AutoStart there i clicked on the add button
-
-http://i.imgur.com/FqVFXEQ.png
-
-Next i added the following which you will notice is the same as the one in Method One "/bin/sh /home/server/Desktop/NzbDrone.sh"
-
-http://i.imgur.com/8gokS5j.png
-
-after that i gave it a name and then pressed "Ok" and then "Close" i then did a reboot of the system 
-
-on reboot i did notice it took a couple more seconds to login this is because this is setting that command to run at login but once logged in i opened my browser and went to http://localhost:8989 and voila it started
-
-
-I cannot guarantee this will work but it seems to be working for me i am Linux newbie and this took me a while to figure out so hopefully by posting here it will help someone else avoid the trouble i went through 
-
-## Systemd
-
-Modern Linux systems have been updated to use the new systemd standard.  The method is very simple and involves creating a service file then enabling it.
+Modern Linux systems have been updated to use the new `systemd` standard. This system is very simple, and involves no bash scripting, but rather a relatively short configuration file.
 
 **Create the service file**
 
 _Be sure to modify the user, group, mono path and install directory._
 
-Create the file `sonarr.service` with the content:
+Create the file using your favorite text editor at `/lib/systemd/system/sonarr.service`
+
+`sudo nano /lib/systemd/system/sonarr.service`
 
 ```
 [Unit]
@@ -230,29 +199,18 @@ Restart=on-failure
 WantedBy=multi-user.target
 ```
 
-**Move the file to your system directory**
-
-Typically located in `/etc/systemd/system/`, **verify before proceeding**.  Will differ based on distribution.   
-
-```bash
-mv sonarr.service /etc/systemd/system/
-```
-
 **Add Sonarr to startup**
 
-```bash
-systemctl enable sonarr.service
-```
+`sudo systemctl enable sonarr.service`
 
 **Start Sonarr service**
 
-Start sonarr via systemd and verify status.
+Start Sonarr and verify status.
     
 ```bash
-systemctl start sonarr.service
-systemctl status sonarr.service
+sudo systemctl start sonarr.service
+sudo systemctl status sonarr.service
 ```
-
 
 ### FreeBSD/FreeNAS ###
 https://raw.github.com/tofagerl/freedrone/master/nzbdrone
