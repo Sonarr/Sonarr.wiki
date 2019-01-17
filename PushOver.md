@@ -6,3 +6,5 @@ It gives you the ability to send up to 7500 messages per month, instead of the c
 
 ### Where do I get the API Key?  ###
 The API Key is found within application you created for your Sonarr, if you need to create one, you can do so here: https://pushover.net/apps/clone/nzbdrone
+
+NOTE : Can someone add some information on how to set Sonarr to only send Pushover notifications to a chosen device? It appears to be sending the notifications to every device I have set up in Pushover.
