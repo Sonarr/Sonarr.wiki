@@ -7,7 +7,7 @@ Sonarr is only able to set the seed ratio/time on clients that support setting t
 | ----------------- | :--------: | :--------: |
 | Deluge            | Yes        | -          |
 | Hadouken          | -          | -          |
-| qBittorrent       | -          | -          |
+| qBittorrent       | Yes        | Yes        |
 | rTorrent          | -          | -          |
 | Torrent Blackhole | -          | -          |
 | Download Station  | -          | -          |
