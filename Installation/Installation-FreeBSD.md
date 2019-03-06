@@ -1,3 +1,11 @@
+<!-- 
+NOTE TO EDITORS
+
+Please do not blindly modify this page. Corrections are always welcome, but when adding new platforms or instructions please contact the Sonarr team first by posting on our forum or opening a Github issue to discuss the change first.
+
+NOTE TO EDITORS
+-->
+
 If you are using a modern FreeBSD, just try these commands first (as root), which will install Sonarr through the package manager:
 ```
 pkg install sonarr

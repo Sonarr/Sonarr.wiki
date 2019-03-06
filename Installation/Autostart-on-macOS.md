@@ -1,3 +1,11 @@
+<!-- 
+NOTE TO EDITORS
+
+Please do not blindly modify this page. Corrections are always welcome, but when adding new platforms or instructions please contact the Sonarr team first by posting on our forum or opening a Github issue to discuss the change first.
+
+NOTE TO EDITORS
+-->
+
 The easiest way (when using Sonarr.app) is using `Login Items`, available in System Preferences, Users and Groups
 
 alternatively you can use the steps below.

@@ -1,3 +1,11 @@
+<!-- 
+NOTE TO EDITORS
+
+Please do not blindly modify this page. Corrections are always welcome, but when adding new platforms or instructions please contact the Sonarr team first by posting on our forum or opening a Github issue to discuss the change first.
+
+NOTE TO EDITORS
+-->
+
 The following instructions are for installing Sonarr on Fedora 20.  The same method should work on Fedora 15-19 and RHEL 7 however I have not tested those environments.
 
 For system v init based versions of Fedora (anything prior to 15), reference the [[CentOS 6]] guide.

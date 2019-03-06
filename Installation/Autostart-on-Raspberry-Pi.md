@@ -1,3 +1,11 @@
+<!-- 
+NOTE TO EDITORS
+
+Please do not blindly modify this page. Corrections are always welcome, but when adding new platforms or instructions please contact the Sonarr team first by posting on our forum or opening a Github issue to discuss the change first.
+
+NOTE TO EDITORS
+-->
+
 ### Upstart script for Raspberry Pi
 Using Upstart allows for more advanced features, such as start/stop and automatic restart if it would crash.
 

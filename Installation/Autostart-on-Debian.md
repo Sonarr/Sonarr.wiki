@@ -1,3 +1,11 @@
+<!-- 
+NOTE TO EDITORS
+
+Please do not blindly modify this page. Corrections are always welcome, but when adding new platforms or instructions please contact the Sonarr team first by posting on our forum or opening a Github issue to discuss the change first.
+
+NOTE TO EDITORS
+-->
+
 # Autostart on Debian using init.d script
 
 The instructions for Ubuntu/Debian did not seem to work for Debian very well, and the pid got lost whenever Sonarr was restarted via the web-ui, so I've included a working script here init.d script here. You'll need to have already created an nzbdrone user.

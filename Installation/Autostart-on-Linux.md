@@ -1,3 +1,11 @@
+<!-- 
+NOTE TO EDITORS
+
+Please do not blindly modify this page. Corrections are always welcome, but when adding new platforms or instructions please contact the Sonarr team first by posting on our forum or opening a Github issue to discuss the change first.
+
+NOTE TO EDITORS
+-->
+
 1. [Upstart (/etc/init)](#method-1-upstart-ubuntu-based-distros-prior-to-1604)
 2. [LSB style init-script (/etc/init.d)](#method-2-lsb-style-init-script-debianubuntu)
 3. [init.d script (Debian)](#method-3-initd-script-debian)
