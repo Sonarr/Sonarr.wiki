@@ -10,8 +10,6 @@ On this page you can find instructions for installing Sonarr v2 on various platf
 
 Some of these instructions have been created or maintained by users from those specific platforms. The Sonarr team only maintains packages for Windows, Debian/Ubuntu and macOS.
 
----
-
 Table of Contents:
 1. [Windows](#windows)
 2. [macOS](#macOS)
