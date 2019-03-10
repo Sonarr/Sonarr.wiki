@@ -24,7 +24,7 @@ Indexer for Japanese media (Anime) exclusively.
 
 ### Torznab ###
 
-Known indexers: hd4free.xyz, Anime Tosho and Nyaa Pantsu.
+Known indexers: Anime Tosho and Nyaa Pantsu as well as Jackett.
 
 Torznab is a wordplay on Torrent and Newznab. It uses the same structure and syntax as the Newznab API specification, but exposing torrent-specific attributes and .torrent files. Thus supports a recent rss feed AND backlog searching capabilities. The specification is not maintained and supported by the Newznab organization.
 (The same api specification is shared with nZEDb)
@@ -66,12 +66,6 @@ Website: http://www.iptorrents.com/
 
 Private tracker, no search api.
 
-### KickassTorrents ###
-
-Website: none
-
-**NOTE:** By default only verified releases will be shown, this can be changed in the KAT settings within Sonarr. If you're not seeing results for in some searches, it is likely because they are not verified results.
-
 ### Nyaa ###
 
 Website: ~~http://www.nyaa.se/~~
@@ -87,7 +81,7 @@ According https://torrents.me/site/nyaa/ nyaa has been taken down by the author 
 
 > The domains Nyaa.se and Nyaa.eu don’t have name servers set and do not point to a website at the moment.
 
-Site has been recreated at http://www.nyaa.si/ (Needs update, can be fixed manually).
+A new site has been created at http://www.nyaa.si/ (Needs update, can be fixed manually). But it's api differ slightly from the one nyaa.se used.
 
 
 ### Rarbg ###
@@ -110,7 +104,7 @@ Website: http://torrentleech.org/
 | Torznab         |     Yes     |    Yes   |   Yes  |   Yes   |Unknown|  Unknown |
 | TorrentRss      |     Yes     |     -    |    -   |    -    |   -   |     -    |
 | BitMeTv         |     Yes     |     -    |    -   |    -    |   -   |     -    |
-| BroadcastheNet  |     Yes     |    Yes   |   Yes  |   Yes   |   -   |     -    |
+| BroadcastheNet  |     Yes     |    Yes   |   Yes  |   Yes   |   -   |   Basic  |
 | HDBits          |     Yes     |    Yes   |   Yes  |   Yes   |Unknown|     -    |
 | IPTorrents      |     Yes     |     -    |    -   |    -    |   -   |     -    |
 | ~~Nyaa~~        |     Yes     |     -    |    -   |    -    |  Yes  |   Basic  |
