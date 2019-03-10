@@ -13,9 +13,11 @@ Both Linux and OS X now have the ability to update directly from the UI or autom
 ### Options ###
 **Automatic** - Enable automatic updating, please test the update process manually to ensure it will work for your setup before enabling
 
-**Mechanism**
-    - **Built-in** - Use Sonarr's own updater
-    - **Script** - Use a custom external script to update Sonarr, it will need to take care of stopping and starting Sonarr during the update process
+**Mechanism**   
+  - **Built-in** - Use Sonarr's own updater
+  - **Script** - Use a custom external script to update Sonarr, it will need to take care of stopping and starting Sonarr during the update process
+  - **Apt** - Set by the Debian/Ubuntu package when updating is managed exclusively via Apt
+  - **Docker** - Set by the Docker image author when updating is only allowed by using a new image version
 
 **Script** - Visible only when *Mechanism* is set to *Script* - Path to update script
 
