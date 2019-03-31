@@ -3,7 +3,7 @@
 ## GET ##
 
 ##### Summary #####
-Searches for new shows on trakt
+Searches for new shows on [TheTVDB.com](https://www.thetvdb.com/) utilizing sonarr.tv's caching and augmentation proxy.
 
 ##### Parameters ######
 
