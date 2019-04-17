@@ -89,7 +89,7 @@ If you require advice for your particular workflow, please contact us on the for
 Please disable the Drone Factory:
 
 - Go to Settings->Download Clients
-- Enable Advanced Settings in the top left
+- Enable Advanced Settings in the top right
 - Make sure the Drone Factory field is empty
 - Make sure the Drone Factory Interval field is set to 0
 - Save settings
