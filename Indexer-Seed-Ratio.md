@@ -11,6 +11,8 @@ Sonarr is only able to set the seed ratio/time on clients that support setting t
 | rTorrent          | -          | -          |
 | Torrent Blackhole | -          | -          |
 | Download Station  | -          | -          |
-| Transmission      | Yes        | Idle Limit |
+| Transmission      | Yes        | Idle Limit <sup>[1]</sup> |
 | uTorrent          | Yes        | Yes        |
 | Vuze              | Yes        | Yes        |
+
+<sup>[1]</sup> _Transmission internally has an Idle Time check, but Sonarr compares it with the seeding time if the idle limit is set on a per-torrent basis. This is done as workaround to Transmission's api limitations._
