@@ -32,7 +32,7 @@ Mono doesn't support intermediate certificates, which results in a broken chain 
 ### Prerequisites
 
 - SSL certificate with Private Key [Create self-signed Certificate](http://www.selfsignedcertificate.com/) or [generate your own](#generate-a-self-signed-certificate)
-- `.pvk` certificate, this can be done by converting a `.key` and `.cert`
+- `.pvk` certificate, this can be done by converting a `.key` and `.crt`
 - *Windows PC/VM*. The conversion tool only works there. OpenSSL 1.0.0 and up should be able to do it, but it needs to be done without a pass phrase, currently (version 1.0.1l) this is not possible.
 
 ### Converting key/cert to pvk on windows
@@ -51,7 +51,7 @@ Mono doesn't support intermediate certificates, which results in a broken chain 
 
 2. You will also need to generate a .cert from .pem
 
-`openssl x509 -inform PEM -in cert.pem -outform DER -out yourdomain.cert`
+`openssl x509 -inform PEM -in cert.pem -outform DER -out yourdomain.crt`
 
 ### Synology Only
 _If you're not running Sonarr on a Synology, skip these steps_
@@ -59,7 +59,7 @@ _If you're not running Sonarr on a Synology, skip these steps_
 1. Place the SSL certificate **and** converted key in `pvk` format in `/volume1/@appstore/nzbdrone/var/`
 2. Load the certificate with `httpcfg` (comes with mono) as `sc-nzbdrone`, the user that runs Sonarr: 
 
-  `su sc-nzbdrone -c "/volume1/@appstore/mono/bin/httpcfg -add -port <SSL_PORT> -pvk yourdomain.pvk -cert yourdomain.cert"`
+  `su sc-nzbdrone -c "/volume1/@appstore/mono/bin/httpcfg -add -port <SSL_PORT> -pvk yourdomain.pvk -cert yourdomain.crt"`
 
   *Replace `<SSL_PORT>` with the SSL port you set in Sonarr.*
 3. Skip the importing step below as the pvk and cert have already been imported
@@ -67,7 +67,7 @@ _If you're not running Sonarr on a Synology, skip these steps_
 ### Importing
 1. Load the certificate with `httpcfg` (comes with mono) with the user that runs Sonarr: 
 
-  `httpcfg -add -port <SSL_PORT> -pvk yourdomain.pvk -cert yourdomain.cert`
+  `httpcfg -add -port <SSL_PORT> -pvk yourdomain.pvk -cert yourdomain.crt`
 
    *Replace `<SSL_PORT>` with the SSL port you set in Sonarr.*
 
@@ -82,4 +82,4 @@ _If you're not running Sonarr on a Synology, skip these steps_
 ## Generate a Self-signed Certificate ##
 
     openssl genrsa -out yourdomain.key 2048
-    openssl req -new -x509 -key yourdomain.key -out yourdomain.cert -days 3650 -subj /CN=yourdomain
+    openssl req -new -x509 -key yourdomain.key -out yourdomain.crt -days 3650 -subj /CN=yourdomain
