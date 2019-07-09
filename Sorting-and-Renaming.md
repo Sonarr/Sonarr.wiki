@@ -37,6 +37,7 @@ Combines with Complete Download Handling to tell Sonarr to use a different path 
 * {MediaInfo Video}
 * {MediaInfo VideoBitDepth}
 * {MediaInfo VideoCodec}
+* {MediaInfo VideoDynamicRange}
 * {Series CleanTitle}
 * {Series Title}
 * {Series TitleThe}
