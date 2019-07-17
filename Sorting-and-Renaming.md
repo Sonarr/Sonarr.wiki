@@ -41,6 +41,9 @@ Combines with Complete Download Handling to tell Sonarr to use a different path 
 * {Series CleanTitle}
 * {Series Title}
 * {Series TitleThe}
+* {TVDB ID}
+* {TVMaze ID}
+* {IMDB ID}
 * {Original Filename}
 * {Original Title}
 * {Quality Full}
