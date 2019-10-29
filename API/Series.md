@@ -92,7 +92,7 @@ Returns all series in your collection
       "votes": 461,
       "value": 8.9
     },
-    "qualityProfileId": 6,
+    "profileId": 6,
     "id": 7
   }
 ]
@@ -162,7 +162,7 @@ Returns the series with the matching ID or 404 if no matching series is found
   ],
   "year": 0,
   "path": "T:\\Archer (2009)",
-  "qualityProfileId": 1,
+  "profileId": 1,
   "seasonFolder": true,
   "monitored": true,
   "useSceneNumbering": false,
@@ -191,7 +191,7 @@ NOTE: if you do not add the required params, then the series wont function. some
 Required:
 `tvdbId (int)`
 `title (string)`
-`qualityProfileId (int)`
+`profileId (int)`
 `titleSlug (string)`
 `images (array)`
 `seasons (array)` - See GET output for format
@@ -257,7 +257,7 @@ It can be used to control which episodes Sonarr monitors after adding the series
       }
     ],
     "path": "T:\\Archer (2009)",
-    "qualityProfileId": 1,
+    "profileId": 1,
     "seasonFolder": true,
     "monitored": true,
     "tvdbId": 110381,
@@ -334,7 +334,7 @@ All parameters (you should perform a GET/{id} and submit the full body with the 
   ],
   "year": 0,
   "path": "T:\\Archer (2009)",
-  "qualityProfileId": 1,
+  "profileId": 1,
   "seasonFolder": true,
   "monitored": true,
   "useSceneNumbering": false,
