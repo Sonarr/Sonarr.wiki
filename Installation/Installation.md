@@ -6,7 +6,7 @@ Please do not blindly modify this page. Corrections are always welcome, but when
 NOTE TO EDITORS
 -->
 
-On this page you can find instructions for installing Sonarr v2 on various platforms. For installing Sonarr v3 BETA, please use the instructions on the [sonarr.tv website](https://sonarr.tv/#downloads-v3) instead.
+On this page you can find instructions for installing Sonarr v2 on various platforms. For installing Sonarr v3 BETA, use the instructions on the [sonarr.tv website](https://sonarr.tv/#downloads-v3).
 
 Some of these instructions have been created or maintained by users from those specific platforms. The Sonarr team only maintains packages for Windows, Debian/Ubuntu and macOS.
 
