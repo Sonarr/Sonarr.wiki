@@ -6,7 +6,7 @@
 ### Troubleshooting ###
 - [[Logging and Log Files]]
 - [[AppData Directory]]
-- [[Newznab]]
+- [[Searches Indexers and Trackers]]
 - [[Recovering from a Failed Update]]
 
 ### Additional Configuration ###
