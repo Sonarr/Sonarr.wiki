@@ -9,6 +9,7 @@
 * [[Logging and Log Files]]
 * [[AppData Directory]]
 * [[Searches Indexers and Trackers]]
+* [[Downloads and Importing]]
 * [[Recovering from a Failed Update]]
 
 ---
