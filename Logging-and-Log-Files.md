@@ -2,6 +2,7 @@ The default log level is Info, if Debug or Trace logs are needed, it will need t
 
 ### Location ###
 The log files are located in Sonarr's [AppData directory](https://github.com/Sonarr/Sonarr/wiki/AppData-Directory), inside the `logs/` folder. You can also access the log files from the Sonarr UI (System: Logs: Files).
+
 **Note**: the Logs Table in the UI is _not_ the same as the log files.
 
 ### Trace/Debug Logs ###
