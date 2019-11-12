@@ -4,10 +4,10 @@
 - [[FAQ]]
 
 ### Troubleshooting ###
+- [[Logging and Log Files]]
 - [[AppData Directory]]
 - [[Newznab]]
 - [[Recovering from a Failed Update]]
-- [[Logging and Log Files]]
 
 ### Additional Configuration ###
 - [[Updating]]
