@@ -22,3 +22,15 @@ Sonarr's AppData folder contains the the databases for logs and general app info
 
 ### Argument
 The `-data` argument forces the location of the AppData folder, so your startup command may be forcing a specific location. This is especially useful when trying to run multiple instances.
+
+```
+user@host ~ $ ps aux | grep -i sonarr
+sonarr     15522 28.3  1.5 3596376 1037600 ?     Ssl  Nov11 291:03 /usr/bin/mono --debug /usr/lib/sonarr/Sonarr.exe -nobrowser -data=/var/lib/sonarr
+```
+
+```
+user@host ~ $ sudo systemctl cat sonarr
+...
+ExecStart=/usr/bin/mono --debug /usr/lib/sonarr/Sonarr.exe -nobrowser -data=/var/lib/sonarr
+...
+```
