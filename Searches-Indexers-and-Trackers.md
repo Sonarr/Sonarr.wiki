@@ -26,6 +26,7 @@ Just like the indexer/tracker test above, when you trigger a search while at Deb
 
 ```
 Logs here!
+Another Change.
 ```
 
 ## Errors
