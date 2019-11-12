@@ -1,0 +1,1 @@
+This page will show how to turn logging up to Trace
