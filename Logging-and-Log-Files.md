@@ -14,6 +14,7 @@ If you're unable to access the Sonarr UI to set the logging level you can do so 
   <LogLevel>debug</LogLevel>
   ...
 </Config>
+```
 
 ### Clearing Logs ###
 You can clear log files and the logs database directly from the UI, under System -> Logs -> Files and System -> Logs respectively.
