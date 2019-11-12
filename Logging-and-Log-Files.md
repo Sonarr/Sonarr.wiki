@@ -1,7 +1,7 @@
 ### Location
 The log files are located in Sonarr's [AppData directory](https://github.com/Sonarr/Sonarr/wiki/AppData-Directory), inside the `logs/` folder. You can also access the log files from the Sonarr UI at System -> Logs -> Files.
 
-**Note**: The Logs Table in the UI is _not_ the same as the log files.
+**Note**: The Logs Table in the UI is _not_ the same as the log files and isn't as useful. If you're asked for logs, please copy/paste from the log *files* and not the table.
 
 ### Sharing Logs
 The logs can be long and hard to read as part of a [forum](https://forums.sonarr.tv/) or [reddit](https://old.reddit.com/r/sonarr/) post and they're spammy in [IRC](http://webchat.freenode.net/?channels=#sonarr) or [Discord](https://discord.gg/M6BvZn5), so *please* use a [pastebin](https://paste.ubuntu.com). The whole file typically isn't needed, just a good amount of context from before and after the issue/error. Don't forget to wait for spammy tasks like the RSS sync or library refresh to finish.
