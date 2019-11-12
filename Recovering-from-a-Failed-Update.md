@@ -3,7 +3,7 @@
 We do everything we can to prevent issues when upgrading, but they occur, this will walk you through the steps of recovering your installation.
 
 ### Determine the issue ###
-The single best place to look when Sonarr won't start after an update is to check your log files, before trying to start Sonarr again, grab your log files [[Log Files]].
+The best place to look when Sonarr won't start after an update is your log files, before trying to start Sonarr again, use [[Logging and Log Files]] to find them and increase the log level.
 
 ##### Migration Issue #####
 Migration errors won't be identical, but here is an example:
