@@ -3,6 +3,12 @@
 - [[Autostart on Linux]]
 - [[FAQ]]
 
+### Troubleshooting ###
+- [[AppData Directory]]
+- [[Newznab]]
+- [[Recovering from a Failed Update]]
+- [[Logging and Log Files]]
+
 ### Additional Configuration ###
 - [[Updating]]
 - [[SSL]]
@@ -22,12 +28,6 @@
 - [[Monitoring Series and Episodes]]
 - [[RSS Sync]]
 - [[Indexer Seed Ratio]]
-
-### Troubleshooting ###
-- [[AppData Directory]]
-- [[Newznab]]
-- [[Recovering from a Failed Update]]
-- [[Log Files]]
 
 ### Development ###
 - [[Contributing]]
