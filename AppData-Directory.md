@@ -5,7 +5,7 @@ Sonarr's AppData folder contains the the databases for logs and general app info
 ### Windows
 `C:\ProgramData\NzbDrone`
 
-### Ubuntu
+### Linux
 `/home/<user>/.config/NzbDrone` (`~/.config/NzbDrone`)
 
 ### OS X
@@ -19,3 +19,6 @@ Sonarr's AppData folder contains the the databases for logs and general app info
 ### QNAP
 `/share/MD0_DATA/homes/admin/.config/NzbDrone`
 `/share/CACHEDEV1_DATA/SONARR_CONFIG`
+
+### Argument
+The `-data` argument forces the location of the AppData folder, so your startup command may be forcing a specific location. This is especially useful when trying to run multiple instances.
