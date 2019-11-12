@@ -5,6 +5,14 @@
 
 ---
 
+**Troubleshooting**
+* [[Logging and Log Files]]
+* [[AppData Directory]]
+* [[Newznab]]
+* [[Recovering from a Failed Update]]
+
+---
+
 **Additional Configuration**
 * [[Updating]]
 * [[SSL]]
@@ -26,14 +34,6 @@
 * [[Monitoring Series and Episodes]]
 * [[RSS Sync]]
 * [[Indexer Seed Ratio]]
-
----
-
-**Troubleshooting**
-* [[Logging and Log Files]]
-* [[AppData Directory]]
-* [[Newznab]]
-* [[Recovering from a Failed Update]]
 
 ---
 
