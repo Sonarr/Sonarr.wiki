@@ -1,1 +1,0 @@
-This page will be about troubleshooting search, indexer and tracker issues.
