@@ -1,4 +1,4 @@
-This is the full trace level log from a manual episode search.
+This is the full trace level log from a manual episode search. This is easier to read in a [pastebin](https://paste.ubuntu.com/p/MdNSNDjtqM/), but is preserved here too just in case.
 
 ```
 19-11-20 13:15:23.6|Trace|Http|Req: 66 [GET] /api/v3/release?episodeId=1                                                                                                                                                                                                                         [5/3289]
