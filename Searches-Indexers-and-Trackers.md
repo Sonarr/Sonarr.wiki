@@ -24,6 +24,8 @@ Just like the indexer/tracker test above, when you trigger a search while at Deb
 
 [[images/Series.Season.Episode.v3.png]]
 
+[[images/Series.Season.Episode.Search.Manual.png]]
+
 ```
 19-11-20 13:15:23.6|Info|NzbSearchService|Searching 1 indexers for [The Fix : S01E01]
 19-11-20 13:15:23.6|Debug|Newznab|Downloading Feed https://api.nzbgeek.info/api?t=tvsearch&cat=5030,5040,5045,5080&extended=1&apikey=(removed)&offset=0&limit=100&tvdbid=354629&season=1&ep=1
