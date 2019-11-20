@@ -32,6 +32,8 @@ Just like the indexer/tracker test above, when you trigger a search while at Deb
 19-11-20 13:15:23.6|Trace|HttpClient|Req: [GET] https://api.nzbgeek.info/api?t=tvsearch&cat=5030,5040,5045,5080&extended=1&apikey=(removed)&offset=0&limit=100&tvdbid=354629&season=1&ep=1
 ```
 
+You can find this *full* trace log at [[Manual Episode Search Trace Log]] along with a pastebin link that is easier to read.
+
 ## Errors
 
 These are some of the common errors you may see when adding an indexer
