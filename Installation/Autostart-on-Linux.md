@@ -53,7 +53,9 @@ WantedBy=multi-user.target
 
 **Enable and start Sonarr**
 
-`sudo systemctl enable --now sonarr.service`
+```bash
+sudo systemctl enable --now sonarr.service
+```
 
 **Check status of Sonarr**
     
