@@ -4,6 +4,7 @@
 - [[FAQ]]
 
 ### Troubleshooting ###
+- [[Asking for Help]]
 - [[Logging and Log Files]]
 - [[AppData Directory]]
 - [[Searches Indexers and Trackers]]
