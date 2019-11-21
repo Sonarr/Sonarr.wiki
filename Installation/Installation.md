@@ -11,13 +11,12 @@ On this page you can find instructions for installing Sonarr v2 on various platf
 Some of these instructions have been created or maintained by users from those specific platforms. The Sonarr team only maintains packages for Windows, Debian/Ubuntu and macOS.
 
 Table of Contents:
-1. [Windows](#windows)
-2. [macOS](#macOS)
-3. [Docker](#Docker)
-4. [Linux](#Linux)
-5. [NAS](#NAS)
-6. [Other References](#other-references)
-
+* [Windows](#windows)
+* [Linux](#Linux)
+* [Docker](#Docker)
+* [macOS](#macOS)
+* [NAS](#NAS)
+* [Other References](#other-references)
 
 # Windows
 1. Download the latest version of Sonarr from [https://sonarr.tv](https://sonarr.tv)
@@ -28,30 +27,6 @@ Table of Contents:
 
 
 <sup>1</sup> The port will be opened on the firewall (if enabled) for the private profile only, if you're connected to a domain or a public network the port will not be opened automatically, but can be done so manually.
-
-# macOS
-
-### Manually
-* Download latest version of Sonarr's OSX package from [https://download.sonarr.tv/v2/master/latest/NzbDrone.master.osx.zip](https://download.sonarr.tv/v2/master/latest/NzbDrone.master.osx.zip)
-* Open the archive and drag the Sonarr icon to your Application folder.
-  * **Note:** _In macOS 10.12+ Gatekeeper App Translocation will prevent Sonarr run directly from the Downloads folder from updating_
-* Open Sonarr.app
-* You should now be able to access Sonarr at [http://localhost:8989](http://localhost:8989)
-
-### Using [Homebrew Cask](https://github.com/caskroom/homebrew-cask) ###
-
-```
-$ brew cask install sonarr
-```
-
-* Open Sonarr from your application folder
-* You should now be able to access Sonarr at [http://localhost:8989](http://localhost:8989) 
-
-
-# Docker
-#### Docker is available on Linux, macOS and Windows
-
-Running Sonarr in a Docker container eases setup and reduces package installation on the host OS. Docker is available on many platforms see the [Docker overview page](https://www.docker.com/products/overview) and install Docker before setting up a Sonarr under Docker. Once Docker is installed you'll need to want to pull the image with `docker pull hotio/sonarr` or `docker pull linuxserver/sonarr` and then create the container. See https://hub.docker.com/r/hotio/sonarr/ or https://hub.docker.com/r/linuxserver/sonarr/ for the options available when creating the image.
 
 # Linux
 
@@ -118,6 +93,32 @@ http://update.sonarr.tv/v2/master/mono/NzbDrone.master.tar.gz
 **Run Nzbdrone with mono (debugging enabled)**
 
     mono --debug NzbDrone.exe
+
+# Docker
+#### Docker is available on Linux, macOS and Windows
+
+Running Sonarr in a Docker container eases setup and reduces package installation on the host OS. Docker is available on many platforms see the [Docker overview page](https://www.docker.com/products/overview) and install Docker before setting up a Sonarr under Docker. Once Docker is installed you'll need to want to pull the image with `docker pull hotio/sonarr` or `docker pull linuxserver/sonarr` and then create the container. See https://hub.docker.com/r/hotio/sonarr/ or https://hub.docker.com/r/linuxserver/sonarr/ for the options available when creating the image.
+
+# macOS
+
+### Manually
+* Download latest version of Sonarr's OSX package from [https://download.sonarr.tv/v2/master/latest/NzbDrone.master.osx.zip](https://download.sonarr.tv/v2/master/latest/NzbDrone.master.osx.zip)
+* Open the archive and drag the Sonarr icon to your Application folder.
+  * **Note:** _In macOS 10.12+ Gatekeeper App Translocation will prevent Sonarr run directly from the Downloads folder from updating_
+* Open Sonarr.app
+* You should now be able to access Sonarr at [http://localhost:8989](http://localhost:8989)
+
+### Using [Homebrew Cask](https://github.com/caskroom/homebrew-cask) ###
+
+```
+$ brew cask install sonarr
+```
+
+* Open Sonarr from your application folder
+* You should now be able to access Sonarr at [http://localhost:8989](http://localhost:8989) 
+
+
+
 
 # NAS
 
