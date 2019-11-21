@@ -20,11 +20,13 @@ Most Linux distributions have moved to [systemd](https://www.freedesktop.org/wik
 
 **Create the service file**
 
-_Be sure to modify the user, group, mono path and install directory._
+_Be sure to modify the user, group, path to the `mono` binary and install directory._
 
-Create the file using your favorite text editor at `/etc/systemd/system/sonarr.service`
+Create and edit the `sonarr.service` file in `/etc/systemd/system/`, where non-package `.service` files are kept.
 
-`sudo nano /etc/systemd/system/sonarr.service`
+```bash
+sudo nano /etc/systemd/system/sonarr.service`
+```
 
 ```
 [Unit]
@@ -56,7 +58,6 @@ WantedBy=multi-user.target
 ```bash
 sudo systemctl enable --now sonarr.service
 ```
-
 **Check status of Sonarr**
     
 ```bash
