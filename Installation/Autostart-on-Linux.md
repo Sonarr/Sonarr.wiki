@@ -20,13 +20,15 @@ Most Linux distributions have moved to [systemd](https://www.freedesktop.org/wik
 
 **Create the service file**
 
-_Be sure to modify the user, group, path to the `mono` binary and install directory._
-
 Create and edit the `sonarr.service` file in `/etc/systemd/system/`, where non-package `.service` files are kept.
 
 ```bash
 sudo nano /etc/systemd/system/sonarr.service`
 ```
+
+**Add and edit this example `sonarr.service` unit**
+
+_Be *sure* to modify the user, group, path to the `mono` binary and install directory._
 
 ```
 [Unit]
@@ -34,7 +36,7 @@ Description=Sonarr Daemon
 After=network.target
 
 [Service]
-# Change or create the required user and group.
+# Change and/or create the required user and group.
 User=sonarr
 Group=sonarr
 
