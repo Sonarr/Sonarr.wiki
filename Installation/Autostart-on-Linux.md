@@ -5,17 +5,62 @@ Please do not blindly modify this page. Corrections are always welcome, but when
 
 NOTE TO EDITORS
 -->
-
-1. [Upstart (/etc/init)](#method-1-upstart-ubuntu-based-distros-prior-to-1604)
-2. [LSB style init-script (/etc/init.d)](#method-2-lsb-style-init-script-debianubuntu)
-3. [init.d script (Debian)](#method-3-initd-script-debian)
-4. [RC.Local](#method-4-rclocal)
-5. [Systemd](#method-5-systemd)
-6. [FreeBSD/FreeNAS](#freebsdfreenas)
+* [Systemd](#systemd)
+* [Upstart (/etc/init)](#upstart-ubuntu-based-distros-prior-to-1604)
+* [LSB style init-script (/etc/init.d)](#lsb-style-init-script-debianubuntu)
+* [init.d script (Debian)](#initd-script-debian)
+* [RC.Local](#rclocal) 
+* [FreeBSD/FreeNAS](#freebsdfreenas)
 
 ***
 
-### Method 1: Upstart (Ubuntu based distros prior to 16.04)
+### Systemd
+
+Modern Linux systems have been updated to use the new `systemd` standard. This system is very simple, and involves no bash scripting, but rather a relatively short configuration file.
+
+**Create the service file**
+
+_Be sure to modify the user, group, mono path and install directory._
+
+Create the file using your favorite text editor at `/lib/systemd/system/sonarr.service`
+
+`sudo nano /lib/systemd/system/sonarr.service`
+
+```
+[Unit]
+Description=Sonarr Daemon
+After=network.target
+
+[Service]
+User=sonarr
+Group=sonarr
+#UMask=002
+
+Type=simple
+ExecStart=/usr/bin/mono --debug /opt/NzbDrone/NzbDrone.exe -nobrowser
+TimeoutStopSec=20
+KillMode=process
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
+```
+
+**Add Sonarr to startup**
+
+`sudo systemctl enable sonarr.service`
+
+**Start Sonarr service**
+
+Start Sonarr and verify status.
+    
+```bash
+sudo systemctl start sonarr.service
+sudo systemctl status sonarr.service
+```
+
+
+### Upstart (Ubuntu based distros prior to 16.04)
 Using Upstart allows for more advanced features, such as start/stop and automatic restart if it crashes.
 
 **Create the NzbDrone Upstart config file**
@@ -50,7 +95,7 @@ Press <kbd>Ctrl</kbd>+<kbd>X</kbd> then <kbd>y</kbd> to save (assuming you're us
 	sudo start nzbdrone
 
 
-### Method 2: LSB style init-script (Debian/Ubuntu)
+### LSB style init-script (Debian/Ubuntu)
 
 1) `sudo edit /etc/init.d/nzbdrone`
 
@@ -164,61 +209,17 @@ Note: The script by default runs as root. I suggest adding an nzbdrone user (`us
 
 Please see [here](https://github.com/Sonarr/Sonarr/wiki/Autostart-on-Debian) for a security note.
 
-### Method 3: init.d script (Debian)
+### init.d script (Debian)
 
 Please see [here](https://github.com/Sonarr/Sonarr/wiki/Autostart-on-Debian) for an alternate init.d script.
 
-### Method 4: RC.Local
+### RC.Local
 
 **Please Note: This is not the most elegant solution but it works**
 
 **This Method Provided by:** protocol77
 
 Please see [RC.Local Alternative](https://github.com/Sonarr/Sonarr/wiki/RC.Local-Alternative-How-To's)
-
-### Method 5: Systemd
-
-Modern Linux systems have been updated to use the new `systemd` standard. This system is very simple, and involves no bash scripting, but rather a relatively short configuration file.
-
-**Create the service file**
-
-_Be sure to modify the user, group, mono path and install directory._
-
-Create the file using your favorite text editor at `/lib/systemd/system/sonarr.service`
-
-`sudo nano /lib/systemd/system/sonarr.service`
-
-```
-[Unit]
-Description=Sonarr Daemon
-After=network.target
-
-[Service]
-User=nzbdrone
-Group=nzbdrone
-
-Type=simple
-ExecStart=/usr/bin/mono /opt/NzbDrone/NzbDrone.exe -nobrowser
-TimeoutStopSec=20
-KillMode=process
-Restart=on-failure
-
-[Install]
-WantedBy=multi-user.target
-```
-
-**Add Sonarr to startup**
-
-`sudo systemctl enable sonarr.service`
-
-**Start Sonarr service**
-
-Start Sonarr and verify status.
-    
-```bash
-sudo systemctl start sonarr.service
-sudo systemctl status sonarr.service
-```
 
 ### FreeBSD/FreeNAS ###
 https://raw.github.com/tofagerl/freedrone/master/nzbdrone
