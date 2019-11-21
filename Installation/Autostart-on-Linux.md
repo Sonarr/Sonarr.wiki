@@ -16,15 +16,15 @@ NOTE TO EDITORS
 
 ### Systemd
 
-Modern Linux systems have been updated to use the new `systemd` standard. This system is very simple, and involves no bash scripting, but rather a relatively short configuration file.
+Most Linux distributions have moved to [systemd](https://www.freedesktop.org/wiki/Software/systemd/), which is much simpler and does not involve bash scripts. Instead, it uses relatively short configuration files with a variety of options.
 
 **Create the service file**
 
 _Be sure to modify the user, group, mono path and install directory._
 
-Create the file using your favorite text editor at `/lib/systemd/system/sonarr.service`
+Create the file using your favorite text editor at `/etc/systemd/system/sonarr.service`
 
-`sudo nano /lib/systemd/system/sonarr.service`
+`sudo nano /etc/systemd/system/sonarr.service`
 
 ```
 [Unit]
@@ -32,12 +32,17 @@ Description=Sonarr Daemon
 After=network.target
 
 [Service]
+# Change or create the required user and group.
 User=sonarr
 Group=sonarr
+
+# The UMask parameter controls the permissions of folders and files created.
 #UMask=002
 
-Type=simple
+# The -data=/path argument can be used to force the config/db folder
 ExecStart=/usr/bin/mono --debug /opt/NzbDrone/NzbDrone.exe -nobrowser
+
+Type=simple
 TimeoutStopSec=20
 KillMode=process
 Restart=on-failure
@@ -46,20 +51,15 @@ Restart=on-failure
 WantedBy=multi-user.target
 ```
 
-**Add Sonarr to startup**
+**Enable and start Sonarr**
 
-`sudo systemctl enable sonarr.service`
+`sudo systemctl enable --now sonarr.service`
 
-**Start Sonarr service**
-
-Start Sonarr and verify status.
+**Check status of Sonarr**
     
 ```bash
-sudo systemctl start sonarr.service
 sudo systemctl status sonarr.service
 ```
-
-
 ### Upstart (Ubuntu based distros prior to 16.04)
 Using Upstart allows for more advanced features, such as start/stop and automatic restart if it crashes.
 
