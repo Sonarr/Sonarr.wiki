@@ -23,7 +23,7 @@ Most Linux distributions have moved to [systemd](https://www.freedesktop.org/wik
 Create and edit the `sonarr.service` file in `/etc/systemd/system/`, where non-package `.service` files are kept.
 
 ```bash
-sudo nano /etc/systemd/system/sonarr.service`
+sudo nano /etc/systemd/system/sonarr.service
 ```
 
 **Add and edit this example `sonarr.service` unit**
