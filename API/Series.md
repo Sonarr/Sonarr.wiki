@@ -92,7 +92,7 @@ Returns all series in your collection
       "votes": 461,
       "value": 8.9
     },
-    "profileId": 6,
+    "qualityProfileId": 6,
     "id": 7
   }
 ]
