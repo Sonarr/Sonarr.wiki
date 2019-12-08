@@ -4,12 +4,11 @@ Sonarr's AppData folder contains the databases for logs and general app informat
 
 ### Windows
 `C:\ProgramData\NzbDrone`
+`C:\ProgramData\Sonarr`
 
 ### Linux
 `/home/$USER/.config/NzbDrone` (`~$USER/.config/NzbDrone`)
-
 `/home/$USER/.config/Sonarr` (`~$USER/.config/Sonarr`)
-
 `/var/lib/sonarr`
 
 ### OS X
