@@ -8,9 +8,9 @@ Sonarr's AppData folder contains the databases for logs and general app informat
 ### Linux
 `/home/$USER/.config/NzbDrone` (`~$USER/.config/NzbDrone`)
 
-or
-
 `/home/$USER/.config/Sonarr` (`~$USER/.config/Sonarr`)
+
+`/var/lib/sonarr`
 
 ### OS X
 `/Users/<user>/.config/NzbDrone` (`~/.config/NzbDrone`)
