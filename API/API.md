@@ -63,9 +63,10 @@ Where:
 Post processing example to refresh the series.
 ```
 $sonarr_seriesid = $env:sonarr_series_id
-$params = @{"name"="RescanSeries";"seriesId"="$sonarr_seriesid";} | ConvertTo-Json
+$params = @{"name"="RescanSeries";"seriesId"="$sonarr_seriesid";} | ConvertTo-Json -Depth 100
 Invoke-WebRequest -Uri http://SONARRIP:SONARRPORT/api/command?apikey=SONARRAPIKEY -Method POST -Body $params
 ```
+NOTE: Default "-Depth" of JSON conversion in PowerShell is set to 2, and many PUT/POST commands use objects that have children deeper than 2, which causes improper conversion on some objects without explicitly setting the Depth. It is a good practice to include it with a large number (100 used in example) to avoid any "500 Server Error" responses.
 
 ### Linux Curl missingEpisodeSearch example
 A backlog search example which uses `curl` to instruct Sonarr to search and download all missing episodes.
