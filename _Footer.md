@@ -1,1 +1,0 @@
-should i be able to add a custom footer?
