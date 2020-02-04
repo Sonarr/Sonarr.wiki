@@ -1,5 +1,8 @@
 ## POST ##
 
+##### Summary #####
+If the title is wanted, Sonarr will grab it.
+
 ##### Parameters #####
 
 Required:
