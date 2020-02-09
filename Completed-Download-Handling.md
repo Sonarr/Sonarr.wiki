@@ -72,8 +72,6 @@ Then you would add a Remote Path Mapping for:
 - Remote Path: `/sda3/download/sabnzbd`   
 - Local Path: `\\10.2.3.4\sabnzbd`
 
-However, the best solution to this problem is to run Sonarr and your Download Client on the same computer.
-
 #### Using Completed Download Handling in a sync setup
 
 A common misunderstanding of Completed Download Handling in comparison with Drone Factory Folder is that it can't be used in a sync setup, common with torrent clients on seedboxes. Thankfully, this isn't true and just requires the correct setup.
