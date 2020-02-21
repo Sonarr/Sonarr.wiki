@@ -218,13 +218,5 @@ Please see [here](https://github.com/Sonarr/Sonarr/wiki/Autostart-on-Debian) for
 
 Please see [here](https://github.com/Sonarr/Sonarr/wiki/Autostart-on-Debian) for an alternate init.d script.
 
-### RC.Local
-
-**Please Note: This is not the most elegant solution but it works**
-
-**This Method Provided by:** protocol77
-
-Please see [RC.Local Alternative](https://github.com/Sonarr/Sonarr/wiki/RC.Local-Alternative-How-To's)
-
 ### FreeBSD/FreeNAS ###
 https://raw.github.com/tofagerl/freedrone/master/nzbdrone
