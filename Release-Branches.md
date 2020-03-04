@@ -1,11 +1,14 @@
 ## Sonarr v2
-- **master (Default/Stable):** It has been tested by users on develop branch and it's not known to have any major issues.
+### Stable
+Use `master`, it has been tested by users on develop branch and it's not known to have any major issues.
 
 
-- **develop (Nightly):** The bleeding edge. Released as soon as code is committed and passed all automated tests, this build may have not been used by us or other users. There is no guarantee that it will even run in some cases. ***Use this branch only if you know what you are doing and are willing to get your hands dirty to recover a failed update.***
+### Nightly
+Use `develop`, the bleeding edge. It is released as soon as code is committed and passes all automated tests. This build may have not been used by us or other users yet. There is no guarantee that it will even run in some cases. ***Use this branch only if you know what you are doing and are willing to get your hands dirty to recover a failed update.***
 
 ## Sonarr v3
-- **phantom-develop:** This is the only branch for v3 right now.
+### Nightly
+Use `phantom-develop` which is the only branch currently.
 
 ## How to change your branch ##
 
