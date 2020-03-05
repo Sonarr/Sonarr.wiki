@@ -107,6 +107,7 @@ Running Sonarr in a Docker container eases setup and reduces package installatio
   * **Note:** _In macOS 10.12+ Gatekeeper App Translocation will prevent Sonarr run directly from the Downloads folder from updating_
 * Open Sonarr.app
 * You should now be able to access Sonarr at [http://localhost:8989](http://localhost:8989)
+  * **Note:** If you receive the message "The application Sonarr can't be opened," run `chmod +x /Applications/Sonarr.app/Contents/MacOS/Sonarr`, and try opening it again.
 
 ### Using [Homebrew Cask](https://github.com/caskroom/homebrew-cask) ###
 
