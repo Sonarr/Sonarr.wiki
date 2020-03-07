@@ -38,6 +38,11 @@ Website: https://plex.tv/
 
 Website: https://plex.tv/
 
+### Synology Indexer
+
+Will notify the Synology indexing service that the download folder needs re-indexing.
+When ran in docker you will need some sort of [proxy](https://github.com/racklin/simple-synoindex-server) for this
+
 ## Others
 
 ### CustomScript
