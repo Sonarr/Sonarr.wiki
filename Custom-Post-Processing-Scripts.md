@@ -42,7 +42,7 @@ Sonarr can execute a custom script when an episode is newly imported or renamed 
 | sonarr_series_path | Full path to the series |
 | sonarr_series_tvdbid | TVDB ID for the series |
 | sonarr_series_tvmazeid | TVMaze ID for the series |
-| sonarr_series_imdb | IMDB ID for the series |
+| sonarr_series_imdbid | IMDB ID for the series |
 | sonarr_series_type | Type of the series, Anime, Daily or Standard |
 | sonarr_episodefile_id | Internal ID of the episode file |
 | sonarr_episodefile_relativepath | Path to the episode file relative to the series' path |
