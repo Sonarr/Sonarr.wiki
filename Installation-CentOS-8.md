@@ -8,7 +8,8 @@ Please note these were the steps taken by an experienced user.
 yum install epel-release yum-utils -y
 rpm --import 'http://pool.sks-keyservers.net/pks/lookup?op=get&search=0x3fa7e0328081bff6a14da29aa6a19b38d3d831ef'
 dnf config-manager --add-repo https://download.mono-project.com/repo/centos8-stable.repo
-
+```
+```
 yum -y install wget git par2cmdline p7zip unrar unzip tar gcc python-feedparser python-configobj python-cheetah python-dbus python-devel libxslt-devel yum-utils  wget mediainfo libzen libmediainfo curl gettext mono-core mono-devel sqlite.x86_64
 ```
 
