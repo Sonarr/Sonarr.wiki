@@ -1,1 +1,1 @@
-See: https://github.com/Sonarr/Sonarr/blob/develop/CONTRIBUTING.md
+See: https://github.com/Sonarr/Sonarr/blob/phantom-develop/CONTRIBUTING.md
