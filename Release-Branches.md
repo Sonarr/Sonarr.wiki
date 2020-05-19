@@ -6,7 +6,7 @@ If you're using Sonarr v2, you can choose between `master` and `develop`. But if
  * `develop`: The bleeding edge. It is released as soon as code is committed and passes all automated tests. This build may have not been used by us or other users yet. There is no guarantee that it will even run in some cases. ***Use this branch only if you know what you are doing and are willing to get your hands dirty to recover a failed update.***
 
 ### Sonarr v3
-`phantom-develop`: The only branch.
+ * `phantom-develop`: The only branch.
 
 ## How to change your branch ##
 
