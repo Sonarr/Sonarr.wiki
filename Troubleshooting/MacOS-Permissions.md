@@ -1,9 +1,9 @@
 
 ### MacOS Catalina Permission Issues ###
 
-#### After upgrading to 3.0.3.851 ####
+#### After upgrading to 3.0.3.867 ####
 
-In Sonarr version 3.0.3.851 the bootstrap shell script was replaced with a compiled binary application.   
+In Sonarr version 3.0.3.867 the bootstrap shell script was replaced with a compiled binary application.   
 This means that permissions previously assigned to `sh` as a workaround will no longer function and permissions should be assigned to the Sonarr App directly.  
 Fortunately due to the new bootstrap application, OSX should present appropriate popups requesting access to required resources.  
 
