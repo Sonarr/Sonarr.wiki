@@ -9,3 +9,10 @@ It is easy to select a range in forms with tick boxes, just tick the first one a
 When you're manually importing, a range of incorrectly numbered, but sequential episodes can be easily fixed. You'll sort them correctly to start with, select the range of files w/ tick + shift-tick, select the correct season and then select the correct episodes w/ tick + shift-tick again. You can even fix single *files* with multiple episodes this way by selecting the right multiple of episodes. Just be sure *all* the files you're fixing are supposed to have the same number of episodes.
 
 [[[https://i.imgur.com/4822wow.gif|width=150px]]](https://i.imgur.com/4822wow.gif)
+
+## Per Indexer Seed Time and Ratio Goals
+You can set per tracker seed time and ratio goals, allowing you to customize your seeding. You can set your public torrents to seed to `1.0`, but your private ones to what ever their rules require or you prefer. Combine that with setting your torrent client to *pause* or *stop* when seeding goals are met and enable the Remove option under Completed Download Handler and Sonarr can clean up your torrents too.
+
+[[[https://i.imgur.com/4x5I1NY.png|width=150px]]](https://i.imgur.com/4x5I1NY.png) [[[https://i.imgur.com/OwCiG4B.png|width=150px]]](https://i.imgur.com/OwCiG4B.png)
+
+
