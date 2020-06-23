@@ -1,1 +1,1 @@
-[[https://i.imgur.com/4822wow.gif | width=100]]
+[[https://i.imgur.com/4822wow.gif|width=100px]]
