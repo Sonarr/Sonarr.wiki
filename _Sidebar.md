@@ -2,6 +2,7 @@
 * [Installation](/Sonarr/Sonarr/wiki/Installation)
 * [[Autostart on Linux]]
 * [[FAQ]]
+* [[Tips and Tricks]]
 
 ---
 
