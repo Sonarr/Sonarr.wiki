@@ -1,1 +1,1 @@
-A page for tips and tricks.
+[[https://i.imgur.com/4822wow.gif]]
