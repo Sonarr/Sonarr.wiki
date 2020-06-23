@@ -11,7 +11,7 @@ When you're manually importing, a range of incorrectly numbered, but sequential 
 [[[https://i.imgur.com/4822wow.gif|width=150px]]](https://i.imgur.com/4822wow.gif)
 
 ## Per Indexer Seed Time and Ratio Goals
-You can set per tracker seed time and ratio goals, allowing you to customize your seeding. You can set your public torrents to seed to `1.0`, but your private ones to what ever their rules require or you prefer. Combine that with setting your torrent client to *pause* or *stop* when seeding goals are met and enable the Remove option under Completed Download Handler and Sonarr can clean up your torrents too.
+You can set per tracker seed time and ratio goals, allowing you to customize your seeding. You can set your public torrents to seed to `1.0`, but your private torrents to whatever you prefer, like that tracker's rules. Combine this with setting your torrent client to *pause* or *stop* when seeding goals are met and the Remove option under Completed Download Handler, Sonarr will clean up your torrents too.
 
 [[[https://i.imgur.com/4x5I1NY.png|width=150px]]](https://i.imgur.com/4x5I1NY.png) [[[https://i.imgur.com/OwCiG4B.png|width=150px]]](https://i.imgur.com/OwCiG4B.png)
 
