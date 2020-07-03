@@ -17,4 +17,8 @@ _Note:_ If you use `Post-Import Category`, Sonarr won't be tracking your torrent
 
 [[[https://i.imgur.com/4x5I1NY.png|width=150px]]](https://i.imgur.com/4x5I1NY.png) [[[https://i.imgur.com/OwCiG4B.png|width=150px]]](https://i.imgur.com/OwCiG4B.png)
 
+## Rename Show Folders
 
+If you've changed your series folder name template and want to rename your existing series folders, you need to use a trick. At Series -> Mass Editor, pick the shows in the same root folder you want to rename folders for and then use the Root Folder changer, but select the *same* root folder they're already in. Be sure to select Yes, Move the Files.
+
+**Note: This is for v3 (phantom) only.**
