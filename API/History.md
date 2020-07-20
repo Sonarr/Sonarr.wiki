@@ -17,7 +17,7 @@ Optional:
 
 `pageSize (int)` - Default: 10
 
-`sortDir (string)` - `asc` or `desc` - Default: asc
+`sortDir (string)` - `asc` or `desc` - Default: desc
 
 `episodeId (int)` - Filters to a specific episode ID
 
