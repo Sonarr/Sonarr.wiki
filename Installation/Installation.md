@@ -168,8 +168,9 @@ Follow instructs from the forum thread
 There are several toolkits maintained that automate the process of installing multiple applications.
 For obvious reasons these do not come with any warranty or endorsement from the Sonarr team.
 
-- [Cloudbox](https://github.com/Cloudbox/Cloudbox)
+- [Cloudbox](https://cloudbox.works/)
 - [DockStarter](https://github.com/GhostWriters/DockSTARTer)
 - [PGBlitz](https://pgblitz.com)
+- [Swizzin](https://swizzin.ltd/)
 
 _Please note that using such toolkits might prevent you from learning or understanding details about how the system is installed and configured, and consequently making it more difficult to investigate any issues you might have._
