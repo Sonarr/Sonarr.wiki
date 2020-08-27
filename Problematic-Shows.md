@@ -1,4 +1,4 @@
-# Fucked Shows
+# ~~Fucked~~ Problematic Shows
 This is a list of the known fucked shows and how/why they're fucked.
 
 ### American Dad
