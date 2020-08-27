@@ -1,7 +1,10 @@
-# American Dad
+# Fucked Shows
+This is a list of the known fucked shows and how/why they're fucked.
 
-# Arrested Development
+### American Dad
 
-# Mythbusters
+### Arrested Development
 
-# Pawn Stars
+### Mythbusters
+
+### Pawn Stars
