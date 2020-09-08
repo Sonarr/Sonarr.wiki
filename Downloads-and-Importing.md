@@ -41,3 +41,10 @@ If your torrent is packed in `.rar` files, you'll need to setup extraction. You 
 
 ## Permissions on the destination
 Don't forget to check permissions and ownership of the *destination*. It is easy to get fixated on the download's ownership and permissions and that is *usually* the cause of permissions related issues, but it *could* be the destination as well. Check that the destination folder(s) exist. Check that a destination *file* doesn't already exist or can't be deleted or moved to recycle bin. Check that ownership and permissions allow the downloaded file to be copied, hard linked or moved.
+
+## Repeated episode downloads
+There are a few causes of repeated downloads, but a recent one is related to the Indexer restriction in Release Profiles. Because the indexer *isn't* stored w/ the episode data, any preferred word scores are *zero* for episodes in your library, *but* during "RSS" and search, they'll be applied. This gets you into a loop where you download the items again and again because it looks like an upgrade, then isn't, then shows up again and looks like an upgrade, then isn't. Don't restrict your release profile to an indexer.
+
+[[[https://i.imgur.com/fgOYMRW.png|width=150px]]](https://i.imgur.com/fgOYMRW.png)
+
+[[[https://i.imgur.com/AHxynWj.png|width=150px]]](https://https://i.imgur.com/AHxynWj.png)
