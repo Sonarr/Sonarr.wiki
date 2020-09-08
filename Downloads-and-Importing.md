@@ -45,6 +45,6 @@ Don't forget to check permissions and ownership of the *destination*. It is easy
 ## Repeated episode downloads
 There are a few causes of repeated downloads, but a recent one is related to the Indexer restriction in Release Profiles. Because the indexer *isn't* stored w/ the episode data, any preferred word scores are *zero* for episodes in your library, *but* during "RSS" and search, they'll be applied. This gets you into a loop where you download the items again and again because it looks like an upgrade, then isn't, then shows up again and looks like an upgrade, then isn't. Don't restrict your release profile to an indexer. See issue [#3853](https://github.com/Sonarr/Sonarr/issues/3853).
 
-[[[https://i.imgur.com/AHxynWj.png|width=250px]]](https://https://i.imgur.com/AHxynWj.png)
-
 [[[https://i.imgur.com/fgOYMRW.png|width=250px]]](https://i.imgur.com/fgOYMRW.png)
+
+[[[https://i.imgur.com/AHxynWj.png|width=250px]]](https://https://i.imgur.com/AHxynWj.png)
