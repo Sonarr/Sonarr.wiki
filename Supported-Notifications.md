@@ -24,6 +24,10 @@ Website: http://www.prowlapp.com/
 
 If you're using Gmail and have 2-factor authentication enabled you need to use an App Specific password: https://support.google.com/accounts/answer/185833
 
+### Sendgrid
+
+Website: https://sendgrid.com/
+
 ## Media Centers
  
 ### Kodi (XBMC)
