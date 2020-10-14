@@ -48,3 +48,6 @@ There are a few causes of repeated downloads, but a recent one is related to the
 [[[https://i.imgur.com/fgOYMRW.png|width=250px]]](https://i.imgur.com/fgOYMRW.png)
 
 [[[https://i.imgur.com/AHxynWj.png|width=250px]]](https://https://i.imgur.com/AHxynWj.png)
+
+## Usenet download misses import
+Sonarr only looks at the 30 most recent downloads in sabnzbd and nzbget, so if you *keep* your history this means that during large queues with import issues, downloads can be silently missed and not imported. The best way to avoid that is to keep your history clear, so that any items that still appear need investigating. You can achieve this by enabling Remove under Completed and Failed Download Handler. In nzbget, this will move items to the *hidden* history which is great. Unfortunately, sabnzbd does not have a similar feature. The best you can achieve there is to use the nzb backup folder.
