@@ -65,7 +65,8 @@ Available in AUR:
 
 ### CentOS / Fedora / RHEL
 [[CentOS 6 Installation Instructions (wiki)|Installation CentOS 6]]   
-[[CentOS 7 Installation Instructions (wiki)|Installation CentOS 7]]   
+[[CentOS 7 Installation Instructions (wiki)|Installation CentOS 7]]    
+[[CentOS 8 Installation Instructions (wiki)|Installation CentOS 8]]   
 [[Fedora Installation (wiki)|Installation Fedora 20]]
 
 ### Raspberry Pi
