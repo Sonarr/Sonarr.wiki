@@ -175,7 +175,7 @@ You can prevent the warning by disabling the affected indexer.
 
 Run the Test on the indexer to force Sonarr to recheck the indexer, please note that the Health Check warning will not always disappear immediately.
 
-### Series Folders ###
+### Series ###
 
 #### Missing root folder ####
 
@@ -188,3 +188,7 @@ This message may appear if a previous root folder is no longer used. To remove o
 Note - if the folder has been removed from the operating system, you will need to recreate the folder in the operating system, and restart Sonarr, or else you will not be able to select it from the dropdown box. After that you can remove the path from the operating system.
 
 The message will continue to appear until all series have their root folder updated to the new root folder. To change the root folder for other series, visit the series editor.
+
+#### Series Removed from TheTVDB ####
+
+The affected series were removed from TheTVDB, this usually happens because it is a duplicate or considered part of a different series. To correct you will need to remove the affected series and add the correct series.
