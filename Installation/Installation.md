@@ -113,7 +113,7 @@ Running Sonarr in a Docker container eases setup and reduces package installatio
 ### Using [Homebrew Cask](https://github.com/caskroom/homebrew-cask) ###
 
 ```
-$ brew cask install sonarr
+$ brew install --cask sonarr
 ```
 
 * Open Sonarr from your application folder
