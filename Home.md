@@ -1,3 +1,5 @@
+## **Note: this is the Legacy v2 Wiki. The new V3 Wiki can be found at [the Servarr Wiki](https://wiki.servarr.com/Sonarr).**
+
 ### Getting Started ###
 - [Installation](/Sonarr/Sonarr/wiki/Installation)
 - [[Autostart on Linux]]
