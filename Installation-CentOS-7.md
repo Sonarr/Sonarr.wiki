@@ -52,7 +52,7 @@ After=syslog.target network.target
 User=sonarr
 Group=sonarr
 Type=simple
-ExecStart=/usr/bin/mono /opt/sonarr/bin/NzbDrone.exe -nobrowser -data /opt/sonarr
+ExecStart=/usr/bin/mono /opt/sonarr/bin/NzbDrone.exe -nobrowser -data /home/sonarr/.config
 TimeoutStopSec=20
 [Install]
 WantedBy=multi-user.target
