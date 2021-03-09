@@ -40,14 +40,6 @@ Generic torrent RSS feed parser.
 
 **NOTE:** The RSS feed must contain a pubdate. The release size is recommended as well.
 
-### BitMeTv ###
-
-Website: http://www.bitmetv.org/
-
-**NOTE:** BitMeTv requires a cookie to be able to access the rss feed. You'll have to retrieve the cookie using your browser.
-The cookie should look like:   
-```uid=123456789; pass=abcdef0123456789abcdef0123456789```
-
 ### BroadcastheNet ###
 
 Website: https://broadcasthe.net/
