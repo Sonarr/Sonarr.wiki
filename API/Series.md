@@ -32,15 +32,19 @@ Returns all series in your collection
     "airTime": "00:01",
     "images": [{
       "coverType": "fanart",
-      "url": "/sonarr/MediaCover/7/fanart.jpg?lastWrite=636072351904299472"
+      "url": "/sonarr/MediaCover/7/fanart.jpg?lastWrite=636072351904299472",
+      "remoteUrl": "https://artworks.thetvdb.com/banners/fanart/original/example.jpg"
+      
     },
     {
       "coverType": "banner",
-      "url": "/sonarr/MediaCover/7/banner.jpg?lastWrite=636071666185812942"
+      "url": "/sonarr/MediaCover/7/banner.jpg?lastWrite=636071666185812942",
+      "remoteUrl": "https://artworks.thetvdb.com/banners/graphical/example.jpg"
     },
     {
       "coverType": "poster",
-      "url": "/sonarr/MediaCover/7/poster.jpg?lastWrite=636071666195067584"
+      "url": "/sonarr/MediaCover/7/poster.jpg?lastWrite=636071666195067584",
+      "remoteUrl": "https://artworks.thetvdb.com/banners/posters/example.jpg"
     }],
     "seasons": [{
       "seasonNumber": 1,
@@ -51,7 +55,7 @@ Returns all series in your collection
         "episodeCount": 13,
         "totalEpisodeCount": 13,
         "sizeOnDisk": 22738179333,
-        "percentOfEpisodes": 100
+        "percentOfEpisodes": 100.0
       }
     },
     {
@@ -63,12 +67,13 @@ Returns all series in your collection
         "episodeCount": 13,
         "totalEpisodeCount": 13,
         "sizeOnDisk": 56544094360,
-        "percentOfEpisodes": 100
+        "percentOfEpisodes": 100.0
       }
     }],
     "year": 2015,
     "path": "F:\\TV_Shows\\Marvels Daredevil",
     "profileId": 6,
+    "languageProfileId": 1,
     "seasonFolder": true,
     "monitored": true,
     "useSceneNumbering": false,
