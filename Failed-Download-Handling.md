@@ -1,3 +1,5 @@
+## **Note: this is the Legacy v2 Wiki. The new V3 Wiki can be found at [the Servarr Wiki](https://wiki.servarr.com/Sonarr).**
+
 Failed Download Handling is compatible with SABnzbd and NZBGet.
 
 There are a couple components that make up the failed download handling process:
