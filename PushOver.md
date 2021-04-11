@@ -1,3 +1,5 @@
+## **Note: this is the Legacy v2 Wiki. The new V3 Wiki can be found at [the Servarr Wiki](https://wiki.servarr.com/Sonarr).**
+
 ### Why do I need to create an Application ###
 Each user is required to create an application in order to avoid reaching the PushOver API call limit. Sonarr has reached a point where its best for our users and for PushOver if each user has their own account. This avoids hitting the API limit like we did in December 2013.
 
