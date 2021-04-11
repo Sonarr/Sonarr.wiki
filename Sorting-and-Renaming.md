@@ -1,3 +1,5 @@
+## **Note: this is the Legacy v2 Wiki. The new V3 Wiki can be found at [the Servarr Wiki](https://wiki.servarr.com/Sonarr).**
+
 ## Terminology
 **Completed Download Handling:** Retrieves completed downloads from your download client and imports them, more information: [[Completed-Download-Handling]]
 
