@@ -5,6 +5,10 @@ Please do not blindly modify this page. Corrections are always welcome, but when
 
 NOTE TO EDITORS
 -->
+
+## **Note: this is the Legacy v2 Wiki. The new V3 Wiki can be found at [the Servarr Wiki](https://wiki.servarr.com/Sonarr).**
+
+
 * [Systemd](#systemd)
 * [Upstart (/etc/init)](#upstart-ubuntu-based-distros-prior-to-1604)
 * [LSB style init-script (/etc/init.d)](#lsb-style-init-script-debianubuntu)
