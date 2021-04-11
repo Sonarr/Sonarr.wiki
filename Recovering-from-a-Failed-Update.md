@@ -1,3 +1,5 @@
+## **Note: this is the Legacy v2 Wiki. The new V3 Wiki can be found at [the Servarr Wiki](https://wiki.servarr.com/Sonarr).**
+
 ### Purpose ###
 
 We do everything we can to prevent issues when upgrading, but they occur, this will walk you through the steps of recovering your installation.
