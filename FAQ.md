@@ -1,3 +1,5 @@
+## **Note: this is the Legacy v2 Wiki. The new V3 Wiki can be found at [the Servarr Wiki](https://wiki.servarr.com/Sonarr).**
+
 - [How does Sonarr find episodes?](#How-does-Sonarr-find-episodes)
 - [Why didn't Sonarr grab an episode I was expecting?](#Why-didnt-Sonarr-grab-an-episode-I-was-expecting)
 - [Why can't Sonarr see my files on a remote server?](#Why-cant-Sonarr-see-my-files-on-a-remote-server)
