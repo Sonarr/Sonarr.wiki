@@ -1,3 +1,5 @@
+## **Note: this is the Legacy v2 Wiki. The new V3 Wiki can be found at [the Servarr Wiki](https://wiki.servarr.com/Sonarr).**
+
 Indexer seed ratio/time is a feature in Sonarr that allows you to set a target seed ratio or time when the torrent is sent to the client, to allow finer control of when a torrent gets removed. 
 
 ## Compatibility
