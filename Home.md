@@ -38,5 +38,3 @@
 
 ### API ###
 - [API](/Sonarr/Sonarr/wiki/API)
-
-#deleteme
