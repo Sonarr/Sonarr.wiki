@@ -4,6 +4,8 @@ All API endpoints are based off of `/api`. As in, if you access Sonarr via `http
 
 All other items build after this.
 
+**There is a new API root in v3 of Sonarr, which can be found at http://localhost:8989/api/v3/`**
+
 ## Authentication ##
 
 All requests made to the API endpoint require the API Key authentication using the `X-Api-Key` header or using the ```?apikey=``` query string:
