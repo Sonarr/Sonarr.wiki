@@ -8,7 +8,8 @@ NOTE TO EDITORS
 
 ## **Note: this is the Legacy v2 Wiki. The new V3 Wiki can be found at [the Servarr Wiki](https://wiki.servarr.com/Sonarr).**
 
-On this page you can find instructions for installing Sonarr v2 on various platforms. For installing Sonarr v3 BETA, use the instructions on the [sonarr.tv website](https://sonarr.tv/#downloads-v3).
+### Sonarr v2 is End of Life
+For installing Sonarr v3, use the instructions on the [sonarr.tv website](https://sonarr.tv/#downloads-v3).
 
 Some of these instructions have been created or maintained by users from those specific platforms. The Sonarr team only maintains packages for Windows, Debian/Ubuntu and macOS.
 
