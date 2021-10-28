@@ -98,6 +98,7 @@ JSON body with quality. For example:
 
 ```
 { 
+  "id": (int)
   "quality": {
     "quality": {
       "id": 8
