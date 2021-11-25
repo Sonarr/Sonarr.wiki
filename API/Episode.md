@@ -1,3 +1,5 @@
+**Endpoint: "/episode"**
+
 ## GET ##
 
 ##### Summary #####
