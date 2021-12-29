@@ -21,7 +21,7 @@ Table of Contents:
 * [Other References](#other-references)
 
 # Windows
-1. [Download](https://linkify.me/xZuw1oe) the latest version of Sonarr
+1. [Download](https://linkify.me/HRHBAQV) the latest version of Sonarr
 * Extract the zip file into your target directory. Use a folder that Sonarr process would have write access to (**DO NOT** use `C:\Program Files` or `C:\Program Files (x86)`)
 * Run `NzbDrone.exe` once as administrator to register the port and URL with Windows (Required for remote access)<sup>1</sup>
 * Manually start Sonarr by running `Nzbdrone.exe` or `ServiceInstall.exe` to install Sonarr as a Windows service.
