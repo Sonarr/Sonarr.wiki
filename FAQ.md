@@ -1,4 +1,5 @@
-## **Note: this is the Legacy v2 Wiki. The new V3 Wiki can be found at [the Servarr Wiki](https://wiki.servarr.com/Sonarr).**
+## **Note: this is the Legacy v2 Wiki. The new V3 Wiki can be found at [the Servarr Wiki](https://wiki.servarr.com/sonarr). Sonarr v2 is end of life and not supported.**
+
 
 - [How does Sonarr find episodes?](#How-does-Sonarr-find-episodes)
 - [Why didn't Sonarr grab an episode I was expecting?](#Why-didnt-Sonarr-grab-an-episode-I-was-expecting)
