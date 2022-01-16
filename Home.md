@@ -1,4 +1,4 @@
-## **Note: this is the Legacy v2 Wiki. The new V3 Wiki can be found at [the Servarr Wiki](https://wiki.servarr.com/en/sonarr).**
+## **Note: this is the Legacy v2 Wiki. The new V3 Wiki can be found at [the Servarr Wiki](https://wiki.servarr.com/sonarr). Sonarr v2 is end of life and not supported.**
 
 ### Getting Started ###
 - [Installation](/Sonarr/Sonarr/wiki/Installation)
