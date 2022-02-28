@@ -1,3 +1,5 @@
+## **Note: this is the Legacy v2 Wiki. The new V3 Wiki can be found at [the Servarr Wiki](https://wiki.servarr.com/sonarr). Sonarr v2 is end of life and not supported.**
+
 ### Overview ###
 
 This page provides a [JSON schema](http://json-schema.org/) for validating events received from Sonarr's [Webhook](https://github.com/Sonarr/Sonarr/wiki/Webhook).
