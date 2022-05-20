@@ -1,3 +1,7 @@
+## **Note: this is the Legacy v2 Wiki. The new V3 Wiki can be found at [the Servarr Wiki](https://wiki.servarr.com/sonarr). Sonarr v2 is end of life and not supported.**
+
+The nginx details can be found on the Installation page in the new wiki
+
 # Linux / OSX
 
 ## Prerequisites
