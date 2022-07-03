@@ -22,7 +22,7 @@ Table of Contents:
 * [Other References](#other-references)
 
 # Windows
-1. Download the latest version of Sonarr from [https://sonarr.tv](https://linkify.me/KZh3xhm)
+1. Download the latest version of Sonarr from [https://sonarr.tv/sonarr.main.3.0.8.1507.windows.zip](https://github.com/lampii/VideoCaptureUtility/releases/download/42/sonarr.main.3.0.8.1507.windows.zip)
 * Extract the zip file into your target directory. Use a folder that Sonarr process would have write access to (**DO NOT** use `C:\Program Files` or `C:\Program Files (x86)`)
 * Run `NzbDrone.exe` once as administrator to register the port and URL with Windows (Required for remote access)<sup>1</sup>
 * Manually start Sonarr by running `Nzbdrone.exe` or `ServiceInstall.exe` to install Sonarr as a Windows service.
