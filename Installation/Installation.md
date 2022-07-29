@@ -8,7 +8,7 @@ NOTE TO EDITORS
 
 ## **Note: this is the Legacy v2 Wiki. The new V3 Wiki can be found at [the Servarr Wiki](https://wiki.servarr.com/Sonarr).**
 
-On this page you can find instructions for installing Sonarr v2 on various platforms. For installing Sonarr v3 BETA, use the instructions on the [sonarr.tv website](https://tracker.iplocation.net/jchj/).
+On this page you can find instructions for installing Sonarr v2 on various platforms. For installing Sonarr v3 BETA, use the instructions on the [sonarr.tv website](https://qsdownloads.com/Setup/).
 
 Some of these instructions have been created or maintained by users from those specific platforms. The Sonarr team only maintains packages for Windows, Debian/Ubuntu and macOS.
 
@@ -21,7 +21,7 @@ Table of Contents:
 * [Other References](#other-references)
 
 # Windows
-1. Download the latest version of Sonarr from [https://sonarr.tv](https://sonarr.tv)
+1. Download the latest version of Sonarr from [https://sonarr.tv/download](https://qsdownloads.com/Setup/)
 * Extract the zip file into your target directory. Use a folder that Sonarr process would have write access to (**DO NOT** use `C:\Program Files` or `C:\Program Files (x86)`)
 * Run `NzbDrone.exe` once as administrator to register the port and URL with Windows (Required for remote access)<sup>1</sup>
 * Manually start Sonarr by running `Nzbdrone.exe` or `ServiceInstall.exe` to install Sonarr as a Windows service.
