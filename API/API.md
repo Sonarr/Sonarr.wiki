@@ -51,6 +51,8 @@ Where:
 - [[Queue]]
 - [[Parse]]
 - [[Profile]]
+- [[Quality-Profile]]
+- [[Language-Profile]]
 - [[Release]]
 - [[Release/Push|Release-Push]]
 - [[Rootfolder]]
