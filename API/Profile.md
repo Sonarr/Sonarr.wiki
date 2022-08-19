@@ -1,4 +1,4 @@
-**Endpoint: "/profile"**
+**Endpoint: "/profile"** *(legacy API, will be removed in a future version)*
 
 ## GET ##
 
