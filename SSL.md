@@ -27,7 +27,7 @@ There are two issues with mono and SSL:
 1. New ciphers aren't supported so some browsers block the connections by default (chrome and FF both do this)
 Mono doesn't support intermediate certificates, which results in a broken chain and the browsers end up requesting a client certificate
 
-2. The second issue can be mitigated by using a certificate chain that doesn't have an intermediate certificate, but most CAs use an intermediate certificate (at least the trusted public ones), which means it leaves you to a self signed certificate. The easiest solution for the time being is a reverse proxy with nginx or apache.
+2. The [second issue](https://github.com/Sonarr/Sonarr/issues/4682) can be mitigated by using a certificate chain that doesn't have an intermediate certificate, but most CAs use an intermediate certificate (at least the trusted public ones), which means it leaves you to a self signed certificate. The easiest solution for the time being is a reverse proxy with nginx or apache.
 
 ### Prerequisites
 
