@@ -2,6 +2,8 @@
 
 All API endpoints are based off of `/api/v{version}/`. As in, if you access Sonarr via `http://localhost:8989`, the API root would be `http://localhost:8989/api/v3/`. You can also take the example `http://192.168.1.20:8989/sonarr/api/v3/`. 
 
+The API Schema can be found here: https://sonarr.tv/docs/api/
+
 All other items build after this.
 
 **The legacy API root which can be found at `http://localhost:8989/api/` will be removed in future a Sonarr version.**
